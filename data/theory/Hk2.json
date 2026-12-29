@@ -1,0 +1,363 @@
+{
+  "type": "theory",
+  "version": "1.0",
+  "subject": "Vật lí 12 - Chương trình GDPT 2018",
+  "lessons": [
+    {
+      "id": "vl12-bai-1",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 1: Cấu trúc của chất. Sự chuyển thể",
+      "summary": "Mô hình động học phân tử về cấu tạo chất và đặc điểm các quá trình chuyển thể (nóng chảy, đông đặc, hoá hơi, ngưng tụ).",
+      "blocks": [
+        {
+          "heading": "1. Mô hình động học phân tử về cấu tạo chất",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Các chất được cấu tạo từ các hạt riêng biệt là <b>phân tử</b> (nguyên tử, ion).</li><li>Các phân tử <b>chuyển động hỗn loạn không ngừng</b>. Nhiệt độ của vật càng cao thì tốc độ chuyển động nhiệt của các phân tử cấu tạo nên vật càng lớn.</li><li>Giữa các phân tử có <b>lực tương tác</b> (gồm lực hút và lực đẩy). Độ lớn của lực tương tác phụ thuộc vào khoảng cách giữa các phân tử: khi khoảng cách nhỏ thì lực đẩy chiếm ưu thế, khi khoảng cách lớn thì lực hút chiếm ưu thế.</li></ul>"
+        },
+        {
+          "heading": "2. Cấu trúc của chất rắn, chất lỏng và chất khí",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Chất rắn:</b> Các phân tử ở rất gần nhau, lực tương tác rất mạnh. Các phân tử dao động quanh vị trí cân bằng cố định nên chất rắn có <b>hình dạng và thể tích xác định</b>. Phân biệt chất rắn kết tinh (có cấu trúc tinh thể, nhiệt độ nóng chảy xác định) và chất rắn vô định hình (không có nhiệt độ nóng chảy xác định).</li><li><b>Chất lỏng:</b> Khoảng cách giữa các phân tử lớn hơn chất rắn, lực tương tác yếu hơn. Các phân tử dao động quanh vị trí cân bằng nhưng vị trí này luôn thay đổi nên chất lỏng có <b>thể tích xác định nhưng không có hình dạng riêng</b> (có hình dạng của bình chứa).</li><li><b>Chất khí:</b> Khoảng cách giữa các phân tử rất lớn so với kích thước phân tử, lực tương tác rất yếu (có thể bỏ qua khi không va chạm). Các phân tử chuyển động hỗn loạn về mọi phía nên chất khí <b>không có hình dạng và thể tích riêng</b>, luôn chiếm toàn bộ thể tích bình chứa.</li></ul>"
+        },
+        {
+          "heading": "3. Sự chuyển thể của các chất",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Sự nóng chảy (rắn → lỏng)</b> và <b>Sự đông đặc (lỏng → rắn):</b> Với chất rắn kết tinh, quá trình nóng chảy và đông đặc xảy ra ở một nhiệt độ xác định gọi là nhiệt độ nóng chảy (cũng là nhiệt độ đông đặc). Trong suốt thời gian nóng chảy, nhiệt độ của chất rắn kết tinh <b>không đổi</b>.</li><li><b>Sự hoá hơi (lỏng → khí)</b> gồm 2 hình thức: <b>Sự bay hơi</b> (xảy ra ở mặt thoáng chất lỏng, ở mọi nhiệt độ) và <b>Sự sôi</b> (xảy ra cả trong lòng và trên mặt thoáng chất lỏng, ở một nhiệt độ sôi xác định).</li><li><b>Sự ngưng tụ (khí → lỏng):</b> Quá trình chuyển ngược lại từ thể khí sang thể lỏng, kèm theo sự tỏa nhiệt.</li><li><b>Thăng hoa (rắn → khí)</b> và <b>Ngưng kết (khí → rắn):</b> Xảy ra ở một số chất như băng khô ($CO_2$ rắn), iot ($I_2$), băng phiến.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-2",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 2: Nội năng. Định luật I của nhiệt động lực học",
+      "summary": "Khái niệm nội năng, hai cách làm thay đổi nội năng và phát biểu, quy ước dấu của Định luật I nhiệt động lực học.",
+      "blocks": [
+        {
+          "heading": "1. Nội năng",
+          "content": "<p><b>Nội năng</b> của một vật là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật. Kí hiệu là $U$, đơn vị là Jun ($\\text{J}$).</p><p class='mt-1'>Nội năng của một vật phụ thuộc vào <b>nhiệt độ $T$</b> và <b>thể tích $V$</b> của vật: $U = f(T, V)$.</p><p class='mt-1'><i>Lưu ý:</i> Đối với <b>khí lí tưởng</b>, bỏ qua thế năng tương tác nên nội năng chỉ phụ thuộc vào nhiệt độ: $U = f(T)$.</p>"
+        },
+        {
+          "heading": "2. Hai cách làm thay đổi nội năng",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Thực hiện công:</b> Có sự chuyển hoá từ cơ năng sang nội năng (hoặc ngược lại). Ví dụ: cọ xát hai bàn tay, nén khí trong xilanh.</li><li><b>Truyền nhiệt:</b> Không có sự chuyển hoá năng lượng mà chỉ có sự truyền nội năng từ vật có nhiệt độ cao sang vật có nhiệt độ thấp. Số đo phần nhiệt năng truyền đi gọi là <b>nhiệt lượng $Q$</b> (đơn vị: $\\text{J}$).</li></ul>"
+        },
+        {
+          "heading": "3. Định luật I của nhiệt động lực học",
+          "content": "<p>Độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được:</p><p class='text-center font-bold my-2'>$$\\Delta U = A + Q$$</p><p><b>Quy ước dấu chuẩn SGK:</b></p><ul class='list-disc pl-5 space-y-1'><li>$Q > 0$: Hệ nhận nhiệt lượng; &nbsp; $Q < 0$: Hệ truyền (toả) nhiệt lượng.</li><li>$A > 0$: Hệ nhận công; &nbsp; $A < 0$: Hệ thực hiện công (sinh công).</li><li>$\\Delta U > 0$: Nội năng tăng; &nbsp; $\\Delta U < 0$: Nội năng giảm.</li></ul><p class='mt-1'><i>Hệ quả:</i> Quá trình đẳng tích ($V = \\text{const} \\Rightarrow A = 0$): $\\Delta U = Q$. Quá trình đoạn nhiệt ($Q = 0$): $\\Delta U = A$. Chu trình ($\\Delta U = 0$): $Q + A = 0$.</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-3",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 3: Nhiệt độ. Thang nhiệt độ – Nhiệt kế",
+      "summary": "Nguyên lí truyền nhiệt, thang nhiệt độ Celsius, Kelvin, Fahrenheit và cách chuyển đổi giữa các thang đo.",
+      "blocks": [
+        {
+          "heading": "1. Nhiệt độ và sự cân bằng nhiệt",
+          "content": "<p>Nhiệt độ cho biết trạng thái cân bằng nhiệt của các vật tiếp xúc nhau và chiều truyền nhiệt năng: nhiệt năng luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Khi nhiệt độ hai vật bằng nhau thì chúng đạt <b>trạng thái cân bằng nhiệt</b>.</p>"
+        },
+        {
+          "heading": "2. Thang nhiệt độ Celsius và Kelvin",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Thang Celsius ($^{\\circ}\\text{C}$):</b> Lấy nhiệt độ nước đá đang tan là $0^{\\circ}\\text{C}$ và nhiệt độ nước đang sôi (ở áp suất $1\\text{ atm}$) là $100^{\\circ}\\text{C}$.</li><li><b>Thang Kelvin ($\\text{K}$ – thang nhiệt độ tuyệt đối):</b> Mốc $0\\text{ K}$ (độ không tuyệt đối, $-273,15^{\\circ}\\text{C}$) là nhiệt độ tại đó động năng chuyển động nhiệt của các phân tử bằng 0 và thế năng tương tác là tối thiểu. Độ chia $1\\text{ K}$ bằng đúng độ chia $1^{\\circ}\\text{C}$.</li></ul><p class='text-center font-bold my-2'>$$T(\\text{K}) = t(^{\\circ}\\text{C}) + 273,15 \\approx t(^{\\circ}\\text{C}) + 273$$</p><p class='text-center font-bold my-1'>$$\\Delta T(\\text{K}) = \\Delta t(^{\\circ}\\text{C})$$</p><p class='mt-1'>Liên hệ thang Fahrenheit: $t(^{\\circ}\\text{F}) = 1,8\\,t(^{\\circ}\\text{C}) + 32$.</p>"
+        },
+        {
+          "heading": "3. Nhiệt kế",
+          "content": "<p>Nhiệt kế hoạt động dựa trên các tính chất vật lí phụ thuộc vào nhiệt độ như: sự nở vì nhiệt của chất lỏng (nhiệt kế thuỷ ngân, rượu), sự thay đổi điện trở theo nhiệt độ (nhiệt điện trở), bức xạ hồng ngoại (nhiệt kế hồng ngoại).</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-4",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 4: Nhiệt dung riêng",
+      "summary": "Định nghĩa nhiệt dung riêng, công thức tính nhiệt lượng trao đổi và phương trình cân bằng nhiệt.",
+      "blocks": [
+        {
+          "heading": "1. Nhiệt dung riêng",
+          "content": "<p><b>Nhiệt dung riêng ($c$)</b> của một chất là nhiệt lượng cần truyền cho $1\\text{ kg}$ chất đó để làm cho nhiệt độ của nó tăng thêm $1^{\\circ}\\text{C}$ (hay $1\\text{ K}$). Đơn vị trong hệ SI: $\\text{J/(kg}\\cdot\\text{K)}$.</p><p class='text-center font-bold my-2'>$$Q = m \\cdot c \\cdot \\Delta t = m \\cdot c \\cdot (t_2 - t_1)$$</p><p>Trong đó: $Q$ là nhiệt lượng ($\\text{J}$), $m$ là khối lượng ($\\text{kg}$), $\\Delta t = \\Delta T$ là độ thay đổi nhiệt độ ($^{\\circ}\\text{C}$ hoặc $\\text{K}$).</p>"
+        },
+        {
+          "heading": "2. Phương trình cân bằng nhiệt",
+          "content": "<p>Khi có nhiều vật trao đổi nhiệt trong một hệ cô lập:</p><p class='text-center font-bold my-2'>$$Q_{\\text{toả}} = Q_{\\text{thu}} \\quad \\Longleftrightarrow \\quad \\sum Q_i = 0$$</p><p><b>Lưu ý khi làm thí nghiệm đo nhiệt dung riêng:</b> $c = \\dfrac{P \\cdot \\tau}{m \\cdot (T_2 - T_1)}$ với $P$ là công suất dòng điện ($\\text{W}$) và $\\tau$ là thời gian đun ($\\text{s}$).</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-5",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 5: Nhiệt nóng chảy riêng",
+      "summary": "Định nghĩa và công thức tính nhiệt lượng trong quá trình nóng chảy/đông đặc ở nhiệt độ không đổi.",
+      "blocks": [
+        {
+          "heading": "1. Định nghĩa và công thức",
+          "content": "<p><b>Nhiệt nóng chảy riêng ($\\lambda$)</b> của một chất là nhiệt lượng cần để làm cho $1\\text{ kg}$ chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy (nhiệt độ không đổi). Đơn vị: $\\text{J/kg}$.</p><p class='text-center font-bold my-2'>$$Q = \\lambda \\cdot m$$</p><p>Khi chất lỏng đông đặc hoàn toàn ở nhiệt độ đông đặc, nó toả ra một nhiệt lượng đúng bằng $Q = \\lambda \\cdot m$.</p>"
+        },
+        {
+          "heading": "2. Đo nhiệt nóng chảy riêng của nước đá",
+          "content": "<p>Dùng nhiệt lượng kế có dây nung công suất $P$, thời gian nước đá nóng chảy hoàn toàn là $\\tau_M - \\tau_N$:</p><p class='text-center font-bold my-2'>$$\\lambda = \\dfrac{P \\cdot (\\tau_M - \\tau_N)}{m}$$</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-6",
+      "chapter": "Chương I: Vật lí nhiệt",
+      "title": "Bài 6: Nhiệt hoá hơi riêng",
+      "summary": "Định nghĩa và công thức tính nhiệt lượng trong quá trình hoá hơi/ngưng tụ.",
+      "blocks": [
+        {
+          "heading": "1. Định nghĩa và công thức",
+          "content": "<p><b>Nhiệt hoá hơi riêng ($L$)</b> của một chất lỏng là nhiệt lượng cần để làm cho $1\\text{ kg}$ chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định. Đơn vị: $\\text{J/kg}$.</p><p class='text-center font-bold my-2'>$$Q = L \\cdot m$$</p><p>Trong đó $m$ là khối lượng chất lỏng đã hoá hơi. Khi hơi ngưng tụ thành chất lỏng ở cùng nhiệt độ, nó toả ra nhiệt lượng $Q = L \\cdot m$.</p>"
+        },
+        {
+          "heading": "2. Đo nhiệt hoá hơi riêng của nước",
+          "content": "<p>Khi nước đang sôi ở $100^{\\circ}\\text{C}$, khối lượng nước giảm đi $\\Delta m = m_1 - m_2$ trong thời gian $\\Delta \\tau$ với công suất đun $P$:</p><p class='text-center font-bold my-2'>$$L = \\dfrac{P \\cdot \\Delta \\tau}{\\Delta m}$$</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-8",
+      "chapter": "Chương II: Khí lí tưởng",
+      "title": "Bài 8: Mô hình động học phân tử chất khí",
+      "summary": "Đặc điểm chuyển động hỗn loạn của phân tử khí và các giả thiết của mô hình khí lí tưởng.",
+      "blocks": [
+        {
+          "heading": "1. Chuyển động của phân tử khí",
+          "content": "<p>Chất khí được cấu tạo từ các phân tử có kích thước rất nhỏ so với khoảng cách giữa chúng. Các phân tử khí chuyển động hỗn loạn, không ngừng; tốc độ càng lớn khi nhiệt độ càng cao. Khi va chạm vào thành bình, chúng gây ra <b>áp suất chất khí</b> lên thành bình.</p>"
+        },
+        {
+          "heading": "2. Khí lí tưởng",
+          "content": "<p>Là mô hình khí gần đúng với các giả thiết:</p><ul class='list-disc pl-5 space-y-1'><li>Các phân tử khí được coi là các <b>chất điểm</b> (bỏ qua thể tích riêng).</li><li>Các phân tử chỉ tương tác với nhau khi <b>va chạm</b>.</li><li>Va chạm giữa các phân tử và giữa phân tử với thành bình là <b>va chạm hoàn toàn đàn hồi</b>.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-9",
+      "chapter": "Chương II: Khí lí tưởng",
+      "title": "Bài 9: Định luật Boyle (Quá trình đẳng nhiệt)",
+      "summary": "Quá trình đẳng nhiệt, định luật Boyle và đồ thị đường đẳng nhiệt trong các hệ toạ độ.",
+      "blocks": [
+        {
+          "heading": "1. Nội dung và công thức",
+          "content": "<p>Khi <b>nhiệt độ không đổi</b> ($T = \\text{const}$), áp suất của một khối lượng khí xác định tỉ lệ nghịch với thể tích của nó:</p><p class='text-center font-bold my-2'>$$p \\cdot V = \\text{hằng số} \\quad \\Longleftrightarrow \\quad p_1 V_1 = p_2 V_2$$</p><p><i>Đơn vị thường dùng:</i> $1\\text{ atm} = 1,013\\times 10^5\\text{ Pa} = 760\\text{ mmHg}$; $1\\text{ bar} = 10^5\\text{ Pa}$; $1\\text{ lít} = 1\\text{ dm}^3 = 10^{-3}\\text{ m}^3$.</p>"
+        },
+        {
+          "heading": "2. Đường đẳng nhiệt",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Trong hệ toạ độ $(p, V)$: đường đẳng nhiệt là một nhánh của <b>đường hypebol</b>. Đường nằm phía trên (xa gốc toạ độ hơn) ứng với nhiệt độ cao hơn ($T_2 > T_1$).</li><li>Trong hệ toạ độ $(p, T)$ hoặc $(V, T)$: đường đẳng nhiệt là đường thẳng vuông góc với trục $T$.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-10",
+      "chapter": "Chương II: Khí lí tưởng",
+      "title": "Bài 10: Định luật Charles (Quá trình đẳng áp)",
+      "summary": "Quá trình đẳng áp, định luật Charles và đồ thị đường đẳng áp.",
+      "blocks": [
+        {
+          "heading": "1. Nội dung và công thức",
+          "content": "<p>Khi <b>áp suất không đổi</b> ($p = \\text{const}$), thể tích của một khối lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối của nó:</p><p class='text-center font-bold my-2'>$$\\dfrac{V}{T} = \\text{hằng số} \\quad \\Longleftrightarrow \\quad \\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$$</p><p>Trong đó $T(\\text{K}) = t(^{\\circ}\\text{C}) + 273$.</p>"
+        },
+        {
+          "heading": "2. Đường đẳng áp",
+          "content": "<p>Trong hệ toạ độ $(V, T)$: đường đẳng áp là đường thẳng nếu kéo dài đi qua <b>gốc toạ độ $O$</b>. Đường có độ dốc nhỏ hơn (gần trục $T$ hơn) ứng với áp suất lớn hơn ($p_2 > p_1$).</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-11",
+      "chapter": "Chương II: Khí lí tưởng",
+      "title": "Bài 11: Phương trình trạng thái của khí lí tưởng",
+      "summary": "Phương trình trạng thái khí lí tưởng, phương trình Clapeyron và các dạng biến đổi thường gặp.",
+      "blocks": [
+        {
+          "heading": "1. Phương trình trạng thái của khí lí tưởng",
+          "content": "<p>Với một lượng khí xác định (số mol $n$ không đổi):</p><p class='text-center font-bold my-2'>$$\\dfrac{pV}{T} = \\text{hằng số} \\quad \\Longleftrightarrow \\quad \\dfrac{p_1 V_1}{T_1} = \\dfrac{p_2 V_2}{T_2}$$</p><p>Quá trình <b>đẳng tích</b> ($V = \\text{const}$): $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2}$.</p>"
+        },
+        {
+          "heading": "2. Phương trình Clapeyron và các dạng biến thể",
+          "content": "<p class='text-center font-bold my-2'>$$pV = nRT = \\dfrac{m}{M}RT$$</p><p>Trong đó: $R \\approx 8,31\\text{ J/(mol}\\cdot\\text{K)}$ (khi $p$ tính bằng $\\text{Pa}$, $V$ tính bằng $\\text{m}^3$), hoặc $R \\approx 0,082\\text{ atm}\\cdot\\text{lít/(mol}\\cdot\\text{K)}$ (khi $p$ tính bằng $\\text{atm}$, $V$ tính bằng $\\text{lít}$).</p><p class='mt-1'><b>Các dạng mở rộng:</b></p><ul class='list-disc pl-5 space-y-1'><li>Theo khối lượng riêng $D = \\dfrac{m}{V}$: $pM = DRT$.</li><li>Theo hằng số Boltzmann $k = \\dfrac{R}{N_A} \\approx 1,38\\times 10^{-23}\\text{ J/K}$ và số phân tử $N$: $pV = NkT$ hay $p = \\mu k T$ (với mật độ phân tử $\\mu = \\dfrac{N}{V}$).</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-12",
+      "chapter": "Chương II: Khí lí tưởng",
+      "title": "Bài 12: Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ",
+      "summary": "Công thức áp suất chất khí vi mô, động năng tịnh tiến trung bình của phân tử và tốc độ căn quân phương.",
+      "blocks": [
+        {
+          "heading": "1. Áp suất chất khí theo mô hình động học phân tử",
+          "content": "<p class='text-center font-bold my-2'>$$p = \\dfrac{1}{3} \\mu m \\overline{v^2} = \\dfrac{2}{3} \\mu \\overline{E_đ}$$</p><p>Trong đó: $\\mu = \\dfrac{N}{V}$ là mật độ phân tử ($\\text{m}^{-3}$), $m$ là khối lượng một phân tử ($\\text{kg}$), $\\overline{v^2}$ là trung bình bình phương tốc độ phân tử, $\\overline{E_đ} = \\dfrac{1}{2}m\\overline{v^2}$ là động năng tịnh tiến trung bình của phân tử khí.</p>"
+        },
+        {
+          "heading": "2. Quan hệ giữa động năng phân tử và nhiệt độ",
+          "content": "<p class='text-center font-bold my-2'>$$\\overline{E_đ} = \\dfrac{3}{2} k T$$</p><p><b>Tốc độ căn quân phương ($v_{\\text{rms}}$):</b></p><p class='text-center font-bold my-2'>$$v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\dfrac{3kT}{m}} = \\sqrt{\\dfrac{3RT}{M}}$$</p><p><i>Lưu ý quan trọng về đơn vị:</i> Trong công thức trên, cả $m$ (khối lượng 1 phân tử) và $M$ (khối lượng mol) đều phải đổi sang <b>kg</b> (ví dụ khí $O_2$: $M = 32\\text{ g/mol} = 0,032\\text{ kg/mol}$).</p><p class='mt-1'><b>Nội năng của khí lí tưởng đơn nguyên tử:</b> $U = N \\cdot \\overline{E_đ} = \\dfrac{3}{2} nRT$.</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-14",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 14: Từ trường",
+      "summary": "Khái niệm từ trường, đường sức từ và các quy tắc xác định chiều đường sức từ.",
+      "blocks": [
+        {
+          "heading": "1. Khái niệm từ trường",
+          "content": "<p><b>Từ trường</b> là trường lực gây ra bởi dòng điện hoặc nam châm, tác dụng lực từ lên một dòng điện khác hay một nam châm khác đặt trong nó. Tương tác giữa nam châm với nam châm, nam châm với dòng điện và dòng điện với dòng điện đều là <b>tương tác từ</b>.</p>"
+        },
+        {
+          "heading": "2. Đường sức từ và Từ trường đều",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Đường sức từ là những đường vẽ trong không gian có từ trường sao cho tiếp tuyến tại mỗi điểm trùng với phương của kim nam châm thử đặt tại điểm đó.</li><li>Các đường sức từ là những đường <b>cong khép kín</b> (bên ngoài nam châm đi ra từ cực Bắc N, đi vào cực Nam S).</li><li><b>Từ trường đều</b> có các đường sức từ là những đường thẳng song song, cùng chiều và cách đều nhau.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-15",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 15: Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ",
+      "summary": "Quy tắc bàn tay trái, công thức lực từ Laplace và định nghĩa vector cảm ứng từ B.",
+      "blocks": [
+        {
+          "heading": "1. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện",
+          "content": "<p>Đoạn dây dẫn thẳng có chiều dài $\\ell$, mang dòng điện $I$ đặt trong từ trường đều $\\vec{B}$ chịu tác dụng của lực từ $\\vec{F}$:</p><ul class='list-disc pl-5 space-y-1'><li><b>Phương:</b> Vuông góc với cả đoạn dây dẫn và đường sức từ $\\vec{B}$.</li><li><b>Chiều:</b> Xác định theo <b>quy tắc bàn tay trái</b> (đặt bàn tay trái sao cho các đường sức từ hướng vào lòng bàn tay, chiều từ cổ tay đến ngón tay giữa là chiều dòng điện, ngón cái choãi ra $90^{\\circ}$ chỉ chiều lực từ $\\vec{F}$).</li><li><b>Độ lớn:</b> $$F = B I \\ell \\sin\\alpha$$ với $\\alpha$ là góc hợp bởi đoạn dây và vector $\\vec{B}$.</li></ul>"
+        },
+        {
+          "heading": "2. Cảm ứng từ",
+          "content": "<p><b>Cảm ứng từ ($B$)</b> là đại lượng đặc trưng cho từ trường về phương diện tác dụng lực. Đơn vị trong hệ SI là <b>Tesla ($\\text{T}$)</b>.</p><p class='text-center font-bold my-2'>$$B = \\dfrac{F}{I \\ell \\sin\\alpha}$$</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-16",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 16: Từ thông. Hiện tượng cảm ứng điện từ",
+      "summary": "Khái niệm từ thông, định luật Lenz về chiều dòng điện cảm ứng và định luật Faraday về suất điện động cảm ứng.",
+      "blocks": [
+        {
+          "heading": "1. Từ thông",
+          "content": "<p>Từ thông gửi qua một khung dây phẳng gồm $N$ vòng dây có diện tích $S$ đặt trong từ trường đều $\\vec{B}$:</p><p class='text-center font-bold my-2'>$$\\Phi = N B S \\cos\\alpha$$</p><p>Với $\\alpha$ là góc hợp bởi vector cảm ứng từ $\\vec{B}$ và vector pháp tuyến $\\vec{n}$ của mặt phẳng khung dây. Đơn vị của từ thông là <b>Vê-be ($\\text{Wb}$)</b>.</p>"
+        },
+        {
+          "heading": "2. Hiện tượng cảm ứng điện từ – Định luật Lenz",
+          "content": "<p>Khi từ thông qua một mạch kín <b>biến thiên</b> thì trong mạch kín xuất hiện <b>dòng điện cảm ứng</b>.</p><p class='mt-1'><b>Định luật Lenz:</b> Dòng điện cảm ứng có chiều sao cho từ trường do nó sinh ra có tác dụng <b>chống lại nguyên nhân</b> (sự biến thiên từ thông ban đầu) sinh ra nó.</p>"
+        },
+        {
+          "heading": "3. Định luật Faraday về suất điện động cảm ứng",
+          "content": "<p>Độ lớn suất điện động cảm ứng xuất hiện trong mạch kín tỉ lệ với tốc độ biến thiên từ thông qua mạch:</p><p class='text-center font-bold my-2'>$$|e_c| = \\left|\\dfrac{\\Delta \\Phi}{\\Delta t}\\right| = N \\left|\\dfrac{\\Delta (BS\\cos\\alpha)}{\\Delta t}\\right|$$</p><p>Với thanh dẫn dài $\\ell$ chuyển động cắt đường sức từ với vận tốc $v$: $|e_c| = B \\ell v \\sin\\theta$.</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-17",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 17: Máy phát điện xoay chiều",
+      "summary": "Nguyên tắc hoạt động của máy phát điện xoay chiều, biểu thức từ thông, suất điện động và giá trị hiệu dụng.",
+      "blocks": [
+        {
+          "heading": "1. Dòng điện và suất điện động xoay chiều",
+          "content": "<p>Khi khung dây $N$ vòng diện tích $S$ quay đều với tốc độ góc $\\omega$ trong từ trường đều $\\vec{B}$:</p><p class='text-center font-bold my-1'>$$\\Phi = NBS \\cos(\\omega t + \\varphi_0) = \\Phi_0 \\cos(\\omega t + \\varphi_0)$$</p><p class='text-center font-bold my-1'>$$e = -\\Phi' = \\omega NBS \\sin(\\omega t + \\varphi_0) = E_0 \\cos\\left(\\omega t + \\varphi_0 - \\dfrac{\\pi}{2}\\right)$$</p><p>Với $E_0 = \\omega NBS = \\omega \\Phi_0$. Suất điện động <b>trễ pha $\\dfrac{\\pi}{2}$</b> so với từ thông.</p>"
+        },
+        {
+          "heading": "2. Giá trị hiệu dụng và Tần số",
+          "content": "<p class='text-center font-bold my-2'>$$I = \\dfrac{I_0}{\\sqrt{2}}, \\qquad U = \\dfrac{U_0}{\\sqrt{2}}, \\qquad E = \\dfrac{E_0}{\\sqrt{2}}$$</p><p>Công suất tỏa nhiệt trên điện trở thuần $R$: $P = R I^2 = U I$ (với $U, I$ là giá trị hiệu dụng).</p><p class='mt-1'><b>Tần số máy phát điện xoay chiều</b> có $p$ cặp cực quay với tốc độ $n$:</p><p class='text-center font-bold my-1'>$$f = n \\cdot p \\text{ (n tính bằng vòng/s)} \\quad \\text{hoặc} \\quad f = \\dfrac{n \\cdot p}{60} \\text{ (n tính bằng vòng/phút)}$$</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-18",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 18: Ứng dụng hiện tượng cảm ứng điện từ",
+      "summary": "Nguyên lí hoạt động của máy biến áp, đàn ghi-ta điện và dòng điện Foucault (bếp từ, phanh điện từ).",
+      "blocks": [
+        {
+          "heading": "1. Máy biến áp",
+          "content": "<p>Dùng để biến đổi điện áp xoay chiều (không làm thay đổi tần số). Với máy biến áp lí tưởng gồm cuộn sơ cấp $N_1$ vòng và cuộn thứ cấp $N_2$ vòng:</p><p class='text-center font-bold my-2'>$$\\dfrac{U_1}{U_2} = \\dfrac{N_1}{N_2} = \\dfrac{I_2}{I_1}$$</p>"
+        },
+        {
+          "heading": "2. Dòng điện Foucault và các ứng dụng khác",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Bếp từ:</b> Dùng từ trường biến thiên tần số cao sinh ra dòng điện Foucault trong đáy nồi kim loại nhiễm từ để làm nóng trực tiếp.</li><li><b>Đàn ghi-ta điện:</b> Dây đàn bằng kim loại rung làm biến thiên từ thông qua cuộn dây pick-up, tạo ra suất điện động cảm ứng rồi khuếch đại thành âm thanh.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-19",
+      "chapter": "Chương III: Từ trường",
+      "title": "Bài 19: Điện từ trường. Mô hình sóng điện từ",
+      "summary": "Mối liên hệ giữa điện trường biến thiên và từ trường biến thiên, đặc điểm của sóng điện từ.",
+      "blocks": [
+        {
+          "heading": "1. Điện từ trường",
+          "content": "<p>Từ trường biến thiên theo thời gian sinh ra điện trường xoáy biến thiên; ngược lại, điện trường biến thiên theo thời gian sinh ra từ trường biến thiên. Hai trường này thống nhất thành một trường duy nhất gọi là <b>điện từ trường</b>.</p>"
+        },
+        {
+          "heading": "2. Đặc điểm của sóng điện từ",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li>Sóng điện từ là <b>sóng ngang</b>: ba vector $(\\vec{E}, \\vec{B}, \\vec{v})$ đôi một vuông góc với nhau và tạo thành một tam diện thuận.</li><li>Sóng điện từ truyền được trong <b>chân không</b> với tốc độ $c \\approx 3 \\times 10^8\\text{ m/s}$.</li><li>Bước sóng trong chân không: $$\\lambda = \\dfrac{c}{f} = c \\cdot T$$</li><li>Tại một điểm trong quá trình truyền sóng, $\\vec{E}$ và $\\vec{B}$ luôn <b>dao động cùng pha</b> với nhau.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-21",
+      "chapter": "Chương IV: Vật lí hạt nhân",
+      "title": "Bài 21: Cấu trúc hạt nhân",
+      "summary": "Thành phần cấu tạo hạt nhân, kí hiệu hạt nhân, đồng vị và đơn vị khối lượng nguyên tử.",
+      "blocks": [
+        {
+          "heading": "1. Cấu tạo và kí hiệu hạt nhân",
+          "content": "<p>Hạt nhân được cấu tạo từ hai loại hạt gọi chung là <b>nucleon</b>: proton ($p$, điện tích $+e$) và neutron ($n$, không mang điện).</p><p class='text-center font-bold my-2'>$$_{Z}^{A}\\text{X}$$</p><ul class='list-disc pl-5 space-y-1'><li>$Z$: Số proton (số hiệu nguyên tử).</li><li>$A = Z + N$: Số khối (tổng số nucleon).</li><li>$N = A - Z$: Số neutron.</li><li><b>Đồng vị:</b> Là các hạt nhân có cùng số proton ($Z$) nhưng khác nhau về số neutron ($N$) (và số khối $A$).</li></ul>"
+        },
+        {
+          "heading": "2. Đơn vị khối lượng nguyên tử và bán kính hạt nhân",
+          "content": "<p>Đơn vị khối lượng nguyên tử ($\\text{amu}$ hoặc $u$): $1\\text{ amu} \\approx 1,66055 \\times 10^{-27}\\text{ kg} \\approx 931,5\\text{ MeV}/c^2$.</p><p class='mt-1'>Bán kính hạt nhân gần đúng: $R \\approx 1,2 \\times 10^{-15} \\cdot A^{1/3}\\text{ (m)}$.</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-22",
+      "chapter": "Chương IV: Vật lí hạt nhân",
+      "title": "Bài 22: Phản ứng hạt nhân và năng lượng liên kết",
+      "summary": "Hệ thức Einstein, độ hụt khối, năng lượng liên kết riêng, các định luật bảo toàn và phản ứng phân hạch, nhiệt hạch.",
+      "blocks": [
+        {
+          "heading": "1. Độ hụt khối và Năng lượng liên kết",
+          "content": "<p>Hệ thức năng lượng – khối lượng của Einstein: $E = mc^2$. ($1\\text{ MeV} = 1,6\\times 10^{-13}\\text{ J}$).</p><p class='text-center font-bold my-1'>$$\\Delta m = Z m_p + (A - Z) m_n - m_X$$</p><p class='text-center font-bold my-1'>$$W_{\\text{lk}} = \\Delta m \\cdot c^2 \\qquad ; \\qquad W_{\\text{lkr}} = \\dfrac{W_{\\text{lk}}}{A}$$</p><p><b>Ý nghĩa:</b> Hạt nhân có <b>năng lượng liên kết riêng $W_{\\text{lkr}}$ càng lớn thì càng bền vững</b> (bền vững nhất ở vùng $50 \\le A \\le 70$, như $^{56}\\text{Fe}$).</p>"
+        },
+        {
+          "heading": "2. Phản ứng hạt nhân và các định luật bảo toàn",
+          "content": "<p>Trong mọi phản ứng hạt nhân luôn bảo toàn: <b>Số nucleon ($A$)</b>, <b>Điện tích ($Z$)</b>, <b>Năng lượng toàn phần</b> và <b>Động lượng</b>. (<i>Không</i> có định luật bảo toàn khối lượng nghỉ và số proton/neutron).</p><p class='text-center font-bold my-2'>$$\\Delta E = (m_{\\text{trước}} - m_{\\text{sau}}) c^2 = (W_{\\text{lk sau}} - W_{\\text{lk trước}}) = (K_{\\text{sau}} - K_{\\text{trước}})$$</p><p>Nếu $\\Delta E > 0$: phản ứng <b>toả năng lượng</b>. Nếu $\\Delta E < 0$: phản ứng <b>thu năng lượng</b>.</p>"
+        },
+        {
+          "heading": "3. Phản ứng phân hạch và nhiệt hạch",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Phân hạch:</b> Một hạt nhân rất nặng ($^{235}\\text{U},\\,^{239}\\text{Pu}$) hấp thụ neutron chậm và vỡ thành hai hạt nhân trung bình, kèm giải phóng năng lượng và $2$–$3$ neutron mới (tạo phản ứng dây chuyền).</li><li><b>Nhiệt hạch (tổng hợp hạt nhân):</b> Hai hay nhiều hạt nhân rất nhẹ ($^2_1\\text{H},\\,^3_1\\text{H}$) kết hợp ở nhiệt độ rất cao thành hạt nhân nặng hơn, toả năng lượng cực lớn.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-23",
+      "chapter": "Chương IV: Vật lí hạt nhân",
+      "title": "Bài 23: Hiện tượng phóng xạ",
+      "summary": "Bản chất các tia phóng xạ, định luật phóng xạ, chu kì bán rã và độ phóng xạ.",
+      "blocks": [
+        {
+          "heading": "1. Các loại tia phóng xạ",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Tia $\\alpha$ ($^4_2\\text{He}$):</b> Bị lệch về bản âm trong điện trường, đâm xuyên yếu, ion hoá mạnh.</li><li><b>Tia $\\beta^-$ ($^0_{-1}e$):</b> Electron, bị lệch nhiều về bản dương.</li><li><b>Tia $\\beta^+$ ($^0_{+1}e$):</b> Positron, bị lệch nhiều về bản âm.</li><li><b>Tia $\\gamma$:</b> Sóng điện từ bước sóng rất ngắn (photon năng lượng cao), <b>không bị lệch</b> trong điện trường và từ trường, đâm xuyên rất mạnh.</li></ul>"
+        },
+        {
+          "heading": "2. Định luật phóng xạ và Độ phóng xạ",
+          "content": "<p>Số hạt nhân mẹ còn lại sau thời gian $t$:</p><p class='text-center font-bold my-1'>$$N(t) = N_0 \\cdot 2^{-t/T} = N_0 \\cdot e^{-\\lambda t} \\qquad ; \\qquad m(t) = m_0 \\cdot 2^{-t/T}$$</p><p>Với hằng số phóng xạ $\\lambda = \\dfrac{\\ln 2}{T}$ ($T$ là <b>chu kì bán rã</b>).</p><p class='mt-1'>Số hạt nhân đã bị phân rã (bằng số hạt nhân con sinh ra): $\\Delta N = N_0 - N(t) = N_0(1 - 2^{-t/T})$.</p><p class='mt-1'><b>Độ phóng xạ ($H$):</b> Đơn vị là Becơren ($\\text{Bq}$, $1\\text{ Bq} = 1$ phân rã/s) hoặc Curi ($1\\text{ Ci} = 3,7 \\times 10^{10}\\text{ Bq}$):</p><p class='text-center font-bold my-1'>$$H(t) = \\lambda N(t) = H_0 \\cdot 2^{-t/T} = H_0 \\cdot e^{-\\lambda t}$$</p>"
+        }
+      ]
+    },
+    {
+      "id": "vl12-bai-24",
+      "chapter": "Chương IV: Vật lí hạt nhân",
+      "title": "Bài 24: Công nghiệp hạt nhân",
+      "summary": "Nguyên lí nhà máy điện hạt nhân, ứng dụng phóng xạ trong y học, nông nghiệp, khảo cổ và an toàn bức xạ.",
+      "blocks": [
+        {
+          "heading": "1. Nhà máy điện hạt nhân",
+          "content": "<p>Chuyển hoá năng lượng từ phản ứng <b>phân hạch có kiểm soát</b> (trong lò phản ứng, dùng thanh điều khiển bằng Bo hoặc Cadimi để hấp thụ neutron dư thừa) thành nhiệt năng → cơ năng (tuabin) → điện năng.</p>"
+        },
+        {
+          "heading": "2. Ứng dụng và An toàn phóng xạ",
+          "content": "<ul class='list-disc pl-5 space-y-1'><li><b>Y học:</b> Xạ trị ung thư (tia $\\gamma$ từ $^{60}\\text{Co}$), chẩn đoán hình ảnh bằng chất đánh dấu phóng xạ.</li><li><b>Khảo cổ học:</b> Xác định tuổi cổ vật hữu cơ bằng đồng vị $^{14}\\text{C}$ ($T \\approx 5730$ năm).</li><li><b>An toàn phóng xạ:</b> Giảm thời gian tiếp xúc, tăng khoảng cách đến nguồn phóng xạ và sử dụng tấm chắn phù hợp (chì, bê tông dày).</li></ul>"
+        }
+      ]
+    }
+  ]
+}
