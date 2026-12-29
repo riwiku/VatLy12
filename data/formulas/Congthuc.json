@@ -1,1 +1,181 @@
-
+{
+  "type": "formulas",
+  "version": "1.0",
+  "subject": "Vật lí 12 - Chương trình GDPT 2018",
+  "groups": [
+    {
+      "chapter": "Chương I: Vật lí nhiệt",
+      "items": [
+        {
+          "id": "ct-vl12-01",
+          "title": "Định luật I Nhiệt động lực học",
+          "formula": "$$\\Delta U = A + Q$$",
+          "description": "Độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận được.",
+          "note": "Quy ước dấu: $Q > 0$ (nhận nhiệt), $Q < 0$ (toả nhiệt); $A > 0$ (nhận công), $A < 0$ (thực hiện/sinh công); $\\Delta U > 0$ (nội năng tăng). Đẳng tích ($A=0$): $\\Delta U = Q$. Đoạn nhiệt ($Q=0$): $\\Delta U = A$."
+        },
+        {
+          "id": "ct-vl12-02",
+          "title": "Chuyển đổi thang nhiệt độ Celsius – Kelvin",
+          "formula": "$$T(\\text{K}) = t(^{\\circ}\\text{C}) + 273,15 \\approx t(^{\\circ}\\text{C}) + 273$$",
+          "description": "Chuyển đổi giữa thang nhiệt độ tuyệt đối Kelvin và thang Celsius.",
+          "note": "Độ biến thiên nhiệt độ bằng nhau ở hai thang: $\\Delta T(\\text{K}) = \\Delta t(^{\\circ}\\text{C})$. Liên hệ Fahrenheit: $t(^{\\circ}\\text{F}) = 1,8\\,t(^{\\circ}\\text{C}) + 32$."
+        },
+        {
+          "id": "ct-vl12-03",
+          "title": "Nhiệt lượng trao đổi (Nhiệt dung riêng)",
+          "formula": "$$Q = m \\cdot c \\cdot \\Delta t = m \\cdot c \\cdot (t_2 - t_1)$$",
+          "description": "Nhiệt lượng cần truyền để thay đổi nhiệt độ của một chất mà không đổi thể.",
+          "note": "$c$: nhiệt dung riêng $\\text{J/(kg}\\cdot\\text{K)}$; $m$: khối lượng ($\\text{kg}$); $Q$: nhiệt lượng ($\\text{J}$). Thí nghiệm: $c = \\dfrac{P \\cdot \\tau}{m \\cdot (T_2 - T_1)}$."
+        },
+        {
+          "id": "ct-vl12-04",
+          "title": "Phương trình cân bằng nhiệt",
+          "formula": "$$Q_{\\text{toả}} = Q_{\\text{thu}} \\quad \\Longleftrightarrow \\quad \\sum Q_i = 0$$",
+          "description": "Áp dụng cho hệ cô lập gồm nhiều vật trao đổi nhiệt với nhau.",
+          "note": "Luôn lấy $\\Delta t = t_{\\text{cao}} - t_{\\text{thấp}} > 0$ khi tách hai vế $Q_{\\text{toả}} = Q_{\\text{thu}}$."
+        },
+        {
+          "id": "ct-vl12-05",
+          "title": "Nhiệt nóng chảy riêng",
+          "formula": "$$Q = \\lambda \\cdot m$$",
+          "description": "Nhiệt lượng cần để làm nóng chảy hoàn toàn (hoặc toả ra khi đông đặc hoàn toàn) ở nhiệt độ nóng chảy.",
+          "note": "$\\lambda$: nhiệt nóng chảy riêng ($\\text{J/kg}$). Thí nghiệm đo bằng dây nung: $\\lambda = \\dfrac{P \\cdot (\\tau_M - \\tau_N)}{m}$."
+        },
+        {
+          "id": "ct-vl12-06",
+          "title": "Nhiệt hoá hơi riêng",
+          "formula": "$$Q = L \\cdot m$$",
+          "description": "Nhiệt lượng cần để làm hoá hơi hoàn toàn (hoặc toả ra khi ngưng tụ hoàn toàn) ở nhiệt độ xác định.",
+          "note": "$L$: nhiệt hoá hơi riêng ($\\text{J/kg}$). Thí nghiệm khi nước sôi: $L = \\dfrac{P \\cdot \\Delta \\tau}{\\Delta m}$."
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II: Khí lí tưởng",
+      "items": [
+        {
+          "id": "ct-vl12-07",
+          "title": "Định luật Boyle (Quá trình đẳng nhiệt)",
+          "formula": "$$p_1 V_1 = p_2 V_2 \\quad (T = \\text{const})$$",
+          "description": "Ở nhiệt độ không đổi, áp suất tỉ lệ nghịch với thể tích.",
+          "note": "Quy đổi đơn vị: $1\\text{ atm} = 1,013\\times 10^5\\text{ Pa} = 760\\text{ mmHg}$; $1\\text{ bar} = 10^5\\text{ Pa}$; $1\\text{ lít} = 1\\text{ dm}^3 = 10^{-3}\\text{ m}^3$."
+        },
+        {
+          "id": "ct-vl12-08",
+          "title": "Định luật Charles (Quá trình đẳng áp)",
+          "formula": "$$\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2} \\quad (p = \\text{const})$$",
+          "description": "Ở áp suất không đổi, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối $T$ (K).",
+          "note": "Trong hệ $(V, T)$, đường đẳng áp là đường thẳng kéo dài đi qua gốc toạ độ $O$."
+        },
+        {
+          "id": "ct-vl12-09",
+          "title": "Phương trình trạng thái khí lí tưởng & Đẳng tích",
+          "formula": "$$\\dfrac{p_1 V_1}{T_1} = \\dfrac{p_2 V_2}{T_2} \\qquad ; \\qquad \\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2} \\ (V = \\text{const})$$",
+          "description": "Liên hệ giữa $p, V, T$ của một lượng khí xác định qua hai trạng thái.",
+          "note": "Bắt buộc dùng nhiệt độ tuyệt đối $T(\\text{K}) = t(^{\\circ}\\text{C}) + 273$."
+        },
+        {
+          "id": "ct-vl12-10",
+          "title": "Phương trình Clapeyron & các dạng biến thể",
+          "formula": "$$pV = nRT = \\dfrac{m}{M}RT \\quad ; \\quad pM = DRT \\quad ; \\quad pV = NkT \\quad ; \\quad p = \\mu k T$$",
+          "description": "Dùng cho một trạng thái cụ thể của khí lí tưởng.",
+          "note": "Nếu dùng $R = 8,31\\text{ J/(mol}\\cdot\\text{K)}$: $p$ tính bằng $\\text{Pa}$, $V$ tính bằng $\\text{m}^3$, $m$ và $M$ tính bằng $\\text{kg}$ (hoặc cùng $\\text{g}$). Nếu dùng $R = 0,082$: $p$ là $\\text{atm}$, $V$ là $\\text{lít}$. Hằng số Boltzmann: $k = \\dfrac{R}{N_A} \\approx 1,38\\times 10^{-23}\\text{ J/K}$; mật độ phân tử $\\mu = \\dfrac{N}{V}$."
+        },
+        {
+          "id": "ct-vl12-11",
+          "title": "Áp suất khí theo mô hình động học phân tử",
+          "formula": "$$p = \\dfrac{1}{3} \\mu m \\overline{v^2} = \\dfrac{2}{3} \\mu \\overline{E_đ}$$",
+          "description": "Liên hệ áp suất vĩ mô với mật độ phân tử và động năng tịnh tiến trung bình.",
+          "note": "$\\mu = N/V$ ($\\text{m}^{-3}$); $m$: khối lượng 1 phân tử ($\\text{kg}$); $\\overline{E_đ} = \\dfrac{1}{2}m\\overline{v^2}$."
+        },
+        {
+          "id": "ct-vl12-12",
+          "title": "Động năng phân tử & Tốc độ căn quân phương",
+          "formula": "$$\\overline{E_đ} = \\dfrac{3}{2} k T \\qquad ; \\qquad v_{\\text{rms}} = \\sqrt{\\overline{v^2}} = \\sqrt{\\dfrac{3kT}{m}} = \\sqrt{\\dfrac{3RT}{M}}$$",
+          "description": "Động năng tịnh tiến trung bình và tốc độ căn quân phương của phân tử khí.",
+          "note": "Cảnh báo đơn vị: trong công thức $v_{\\text{rms}}$, CẢ $m$ (khối lượng 1 phân tử) và $M$ (khối lượng mol) đều PHẢI đổi sang **kg** (ví dụ $O_2$: $M = 0,032\\text{ kg/mol}$). Nội năng khí đơn nguyên tử: $U = \\dfrac{3}{2} nRT$."
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III: Từ trường",
+      "items": [
+        {
+          "id": "ct-vl12-13",
+          "title": "Lực từ tác dụng lên đoạn dây dẫn mang dòng điện",
+          "formula": "$$F = B I \\ell \\sin\\alpha \\qquad \\Longrightarrow \\qquad B = \\dfrac{F}{I \\ell \\sin\\alpha}$$",
+          "description": "Độ lớn lực từ (Laplace) và định nghĩa cảm ứng từ $B$.",
+          "note": "$\\alpha$: góc hợp bởi đoạn dây và vector $\\vec{B}$; $B$ đơn vị Tesla ($\\text{T}$). Chiều lực từ xác định bằng quy tắc bàn tay trái."
+        },
+        {
+          "id": "ct-vl12-14",
+          "title": "Từ thông qua khung dây",
+          "formula": "$$\\Phi = N B S \\cos\\alpha$$",
+          "description": "Từ thông gửi qua khung dây phẳng gồm $N$ vòng, diện tích $S$.",
+          "note": "$\\alpha = (\\vec{B}, \\vec{n})$ là góc giữa cảm ứng từ và **pháp tuyến** mặt phẳng khung dây. Nếu đề cho góc $\\beta$ hợp bởi $\\vec{B}$ và mặt phẳng khung thì $\\alpha = 90^{\\circ} - \\beta$. Đơn vị: Weber ($\\text{Wb}$)."
+        },
+        {
+          "id": "ct-vl12-15",
+          "title": "Suất điện động cảm ứng (Định luật Faraday)",
+          "formula": "$$|e_c| = \\left|\\dfrac{\\Delta \\Phi}{\\Delta t}\\right| = N \\left|\\dfrac{\\Delta(BS\\cos\\alpha)}{\\Delta t}\\right|$$",
+          "description": "Độ lớn suất điện động cảm ứng xuất hiện trong mạch kín khi từ thông biến thiên.",
+          "note": "Trường hợp thanh dẫn dài $\\ell$ chuyển động cắt đường sức từ: $|e_c| = B \\ell v \\sin\\theta$."
+        },
+        {
+          "id": "ct-vl12-16",
+          "title": "Máy phát điện xoay chiều & Giá trị hiệu dụng",
+          "formula": "$$e = E_0 \\cos\\left(\\omega t + \\varphi_0 - \\dfrac{\\pi}{2}\\right) \\quad (E_0 = \\omega NBS) \\qquad ; \\qquad I = \\dfrac{I_0}{\\sqrt{2}}, \\ U = \\dfrac{U_0}{\\sqrt{2}}, \\ E = \\dfrac{E_0}{\\sqrt{2}}$$",
+          "description": "Biểu thức suất điện động xoay chiều và mối liên hệ giá trị hiệu dụng – cực đại.",
+          "note": "Suất điện động trễ pha $\\pi/2$ so với từ thông. Tần số máy phát có $p$ cặp cực: $f = np$ ($n$: vòng/s) hoặc $f = \\dfrac{np}{60}$ ($n$: vòng/phút)."
+        },
+        {
+          "id": "ct-vl12-17",
+          "title": "Máy biến áp lí tưởng",
+          "formula": "$$\\dfrac{U_1}{U_2} = \\dfrac{N_1}{N_2} = \\dfrac{I_2}{I_1}$$",
+          "description": "Liên hệ điện áp, cường độ dòng điện và số vòng dây ở hai cuộn sơ cấp – thứ cấp.",
+          "note": "Máy biến áp làm thay đổi điện áp và cường độ dòng điện nhưng **không** làm thay đổi tần số."
+        },
+        {
+          "id": "ct-vl12-18",
+          "title": "Bước sóng điện từ trong chân không",
+          "formula": "$$\\lambda = \\dfrac{c}{f} = c \\cdot T$$",
+          "description": "Liên hệ bước sóng, tần số và chu kì của sóng điện từ truyền trong chân không.",
+          "note": "Với tốc độ ánh sáng $c \\approx 3 \\times 10^8\\text{ m/s}$. Sóng điện từ là sóng ngang, $\\vec{E}$ và $\\vec{B}$ dao động cùng pha."
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV: Vật lí hạt nhân",
+      "items": [
+        {
+          "id": "ct-vl12-19",
+          "title": "Kí hiệu hạt nhân & Bán kính hạt nhân",
+          "formula": "$$_{Z}^{A}\\text{X} \\quad (A = Z + N) \\qquad ; \\qquad R \\approx 1,2 \\times 10^{-15} \\cdot A^{1/3}\\text{ (m)}$$",
+          "description": "Cấu tạo nucleon (proton $Z$, neutron $N$) và bán kính gần đúng của hạt nhân.",
+          "note": "$1\\text{ amu} \\approx 1,66055 \\times 10^{-27}\\text{ kg} \\approx 931,5\\text{ MeV}/c^2$; $1\\text{ MeV} = 1,6 \\times 10^{-13}\\text{ J}$."
+        },
+        {
+          "id": "ct-vl12-20",
+          "title": "Độ hụt khối, Năng lượng liên kết & Năng lượng liên kết riêng",
+          "formula": "$$\\Delta m = Z m_p + (A - Z) m_n - m_X \\qquad ; \\qquad W_{\\text{lk}} = \\Delta m \\cdot c^2 \\qquad ; \\qquad W_{\\text{lkr}} = \\dfrac{W_{\\text{lk}}}{A}$$",
+          "description": "Đặc trưng cho độ bền vững của hạt nhân nguyên tử.",
+          "note": "Hạt nhân có $W_{\\text{lkr}}$ càng lớn thì càng bền vững (bền vững nhất vùng $50 \\le A \\le 70$, như $^{56}\\text{Fe}$)."
+        },
+        {
+          "id": "ct-vl12-21",
+          "title": "Năng lượng phản ứng hạt nhân",
+          "formula": "$$\\Delta E = (m_{\\text{trước}} - m_{\\text{sau}}) c^2 = (W_{\\text{lk sau}} - W_{\\text{lk trước}}) = (K_{\\text{sau}} - K_{\\text{trước}})$$",
+          "description": "Tính năng lượng toả ra hoặc thu vào trong phản ứng hạt nhân.",
+          "note": "$\\Delta E > 0$: phản ứng **toả** năng lượng; $\\Delta E < 0$: phản ứng **thu** năng lượng. Bảo toàn: $A, Z$, năng lượng toàn phần, động lượng."
+        },
+        {
+          "id": "ct-vl12-22",
+          "title": "Định luật phóng xạ & Độ phóng xạ",
+          "formula": "$$N(t) = N_0 \\cdot 2^{-t/T} = N_0 \\cdot e^{-\\lambda t} \\qquad ; \\qquad H(t) = \\lambda N(t) = H_0 \\cdot 2^{-t/T}$$",
+          "description": "Số hạt nhân mẹ còn lại và độ phóng xạ sau thời gian $t$.",
+          "note": "Hằng số phóng xạ: $\\lambda = \\dfrac{\\ln 2}{T}$. Số hạt bị phân rã: $\\Delta N = N_0(1 - 2^{-t/T})$. Đơn vị: $1\\text{ Ci} = 3,7 \\times 10^{10}\\text{ Bq}$. Khối lượng còn lại: $m(t) = m_0 \\cdot 2^{-t/T}$."
+        }
+      ]
+    }
+  ]
+}
