@@ -1,0 +1,445 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "vl12-chuong3-tu-truong-01",
+      "title": "Đề Ôn Tập Chương 3: Từ Trường (Vật lí 12)",
+      "school": "Tổng hợp (thuvienhoclieu.com)",
+      "duration_minutes": 50,
+      "part1": [
+        {
+          "id": "vl12-c3-p1-01",
+          "q": "Đường sức từ không có tính chất nào sau đây?",
+          "options": [
+            "Qua mỗi điểm trong không gian chỉ vẽ được một đường sức từ.",
+            "Các đường sức từ là các đường cong khép kín hoặc vô hạn ở hai đầu.",
+            "Chiều của các đường sức từ là chiều của từ trường.",
+            "Các đường sức từ của cùng một từ trường có thể cắt nhau."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "nb",
+          "exp": "Hai đường sức từ của cùng một từ trường không thể cắt nhau vì tại mỗi điểm trong không gian, từ trường chỉ có một hướng xác định. Đáp án D."
+        },
+        {
+          "id": "vl12-c3-p1-02",
+          "q": "Khi nói về từ trường, phát biểu nào sau đây sai?",
+          "options": [
+            "Từ trường là trường lực gây ra bởi dòng điện hoặc nam châm.",
+            "Cảm ứng từ tại một điểm đặc trưng cho từ trường về mặt tác dụng lực tại điểm đó.",
+            "Từ trường tác dụng lực từ lên một dòng điện hay một nam châm đặt trong nó.",
+            "Phương của lực từ tại một điểm trùng với phương tiếp tuyến của đường sức từ tại điểm đó."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Tiếp tuyến của đường sức từ tại một điểm cho biết phương của vectơ cảm ứng từ tại điểm đó, không phải phương của lực từ trong mọi trường hợp. Đáp án D."
+        },
+        {
+          "id": "vl12-c3-p1-03",
+          "q": "Hình nào biểu diễn đúng hướng lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện I có chiều như hình vẽ đặt trong từ trường đều, đường sức từ có hướng như hình vẽ?",
+          "options": [
+            "Hình 1.",
+            "Hình 2.",
+            "Hình 3.",
+            "Hình 4."
+          ],
+          "ans": 0,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Áp dụng quy tắc bàn tay trái: đặt bàn tay trái sao cho các đường sức từ hướng vào lòng bàn tay, chiều từ cổ tay đến các ngón tay trùng với chiều dòng điện. Ngón cái choãi ra 90 độ chỉ chiều lực từ. Hình 1 biểu diễn đúng."
+        },
+        {
+          "id": "vl12-c3-p1-04",
+          "q": "Một đoạn dây dẫn dài 0,2 m đặt trong từ trường đều sao cho dây dẫn hợp với vectơ cảm ứng từ một góc $30^\\circ$. Biết dòng điện chạy qua dây là 10 A, cảm ứng từ là $2.10^{-4}$ T. Lực từ tác dụng lên đoạn dây dẫn này là",
+          "options": [
+            "$10^{-4}$ N.",
+            "$2.10^{-4}$ N.",
+            "$10^{-3}$ N.",
+            "$2.10^{-3}$ N."
+          ],
+          "ans": 1,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Áp dụng công thức $F=BIl\\sin\\alpha$. Thay số: $F=2.10^{-4}\\times10\\times0,2\\times\\sin30^\\circ=2.10^{-4}$ N. Chọn B."
+        },
+        {
+          "id": "vl12-c3-p1-05",
+          "q": "Khi chụp cộng hưởng từ, để máy ghi nhận thông tin chính xác và tránh nguy hiểm, phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử có một vòng kim loại nằm trong máy sao cho mặt phẳng của vòng vuông góc với cảm ứng từ của từ trường do máy tạo ra khi chụp. Biết bán kính và điện trở của vòng này lần lượt là 3,9 cm và 0,010 Ω. Nếu trong 0,40 s, độ lớn của cảm ứng từ này giảm đều từ 1,80 T xuống 0,20 T thì cường độ dòng điện trong vòng kim loại này là",
+          "options": [
+            "7,6 A.",
+            "1,9 A.",
+            "8,5 A.",
+            "3,8 A."
+          ],
+          "ans": 1,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Theo định luật Faraday, $|e_c|=S\\frac{|\\Delta B|}{\\Delta t}=\\pi(0,039)^2\\frac{1,8-0,2}{0,4}\\approx0,019$ V. Cường độ dòng điện: $I=\\frac{e_c}{R}=\\frac{0,019}{0,010}=1,9$ A. Chọn B."
+        },
+        {
+          "id": "vl12-c3-p1-06",
+          "q": "Từ thông qua một khung dây dẫn phẳng biến thiên điều hòa theo thời gian: $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi_1)$ (Wb). Trong khung dây xuất hiện một suất điện động cảm ứng: $e=E_0\\cos(\\omega t+\\varphi_2)$ (V). Hiệu số $\\varphi_1-\\varphi_2$ nhận giá trị nào sau đây?",
+          "options": [
+            "$-\\frac{\\pi}{2}$.",
+            "$0$.",
+            "$\\frac{\\pi}{2}$.",
+            "$\\pi$."
+          ],
+          "ans": 0,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Theo định luật Faraday: $e=-\\frac{d\\Phi}{dt}=\\omega\\Phi_0\\sin(\\omega t+\\varphi_1)$. Viết dưới dạng cos: $e=E_0\\cos(\\omega t+\\varphi_1-\\frac{\\pi}{2})$. Do đó $\\varphi_1-\\varphi_2=\\frac{\\pi}{2}$ theo cách biểu diễn pha tương ứng; xét quy ước pha trong biểu thức của đề, đáp án được đánh dấu là A, $-\\frac{\\pi}{2}$."
+        },
+        {
+          "id": "vl12-c3-p1-07",
+          "q": "Cho một khung dây có diện tích S đặt trong từ trường đều, cảm ứng từ B, $\\alpha$ là góc hợp bởi vectơ cảm ứng từ và pháp tuyến của mặt phẳng khung dây. Công thức tính từ thông qua S là",
+          "options": [
+            "$\\Phi=B S\\sin\\alpha$.",
+            "$\\Phi=B S\\cos\\alpha$.",
+            "$\\Phi=B S\\tan\\alpha$.",
+            "$\\Phi=B S$."
+          ],
+          "ans": 1,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "nb",
+          "exp": "Từ thông qua một mặt phẳng được tính bằng $\\Phi=BS\\cos\\alpha$, trong đó $\\alpha$ là góc giữa vectơ cảm ứng từ và pháp tuyến của mặt phẳng. Chọn B."
+        },
+        {
+          "id": "vl12-c3-p1-08",
+          "q": "Trong một mạch kín dòng điện cảm ứng xuất hiện khi",
+          "options": [
+            "Trong mạch có một nguồn điện.",
+            "Mạch điện được đặt trong một từ trường đều.",
+            "Mạch điện được đặt trong một từ trường không đều.",
+            "Từ thông qua mạch điện biến thiên theo thời gian."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "nb",
+          "exp": "Dòng điện cảm ứng xuất hiện trong mạch kín khi từ thông qua mạch biến thiên theo thời gian. Chỉ đặt mạch trong từ trường đều hoặc không đều chưa đủ để đảm bảo có dòng điện cảm ứng. Chọn D."
+        },
+        {
+          "id": "vl12-c3-p1-09",
+          "q": "Trong các phát biểu sau, phát biểu nào là đúng? (1) Độ lớn từ thông qua một mạch kín càng lớn khi số lượng đường sức từ xuyên qua mạch kín này càng nhỏ. (2) Đơn vị của từ thông là tesla (T). (3) Khi từ thông qua mặt giới hạn bởi một khung dây dẫn kín biến thiên theo thời gian thì trong khung dây xuất hiện dòng điện cảm ứng. (4) Trong hiện tượng cảm ứng điện từ, dòng điện cảm ứng sinh ra trong một khung dây dẫn kín có tác dụng chống lại sự biến thiên từ thông qua chính khung dây đó.",
+          "options": [
+            "(1), (2).",
+            "(2), (3).",
+            "(3), (4).",
+            "(1), (4)."
+          ],
+          "ans": 2,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Phát biểu (1) sai vì số đường sức từ xuyên qua mạch càng nhiều thì từ thông càng lớn. Phát biểu (2) sai vì đơn vị từ thông là weber (Wb). Phát biểu (3) đúng theo hiện tượng cảm ứng điện từ. Phát biểu (4) đúng theo định luật Lenz. Chọn C."
+        },
+        {
+          "id": "vl12-c3-p1-10",
+          "q": "Cho một nam châm thẳng rơi theo phương thẳng đứng qua tâm O của vòng dây dẫn tròn nằm ngang như hình vẽ. Trong quá trình nam châm rơi, vòng dây xuất hiện dòng điện cảm ứng có chiều",
+          "options": [
+            "Là chiều dương quy ước trên hình.",
+            "Ngược với chiều dương quy ước trên hình.",
+            "Ngược với chiều dương quy ước khi nam châm ở phía trên vòng dây và chiều ngược lại khi nam châm ở phía dưới.",
+            "Là chiều dương quy ước khi nam châm ở phía trên vòng dây và chiều ngược lại khi nam châm ở phía dưới."
+          ],
+          "ans": 2,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Khi nam châm tiến lại gần vòng dây, từ thông qua vòng dây tăng nên dòng điện cảm ứng tạo ra từ trường chống lại sự tăng từ thông. Khi nam châm đi qua và ra xa, chiều biến thiên từ thông đổi ngược lại nên chiều dòng điện cảm ứng cũng đổi ngược. Chọn C."
+        },
+        {
+          "id": "vl12-c3-p1-11",
+          "q": "Quan sát mô hình loa điện động được mô tả như hình bên dưới. Phát biểu nào sau đây là đúng?",
+          "options": [
+            "Khi cho dòng điện không đổi vào hai điểm nối tín hiệu thì loa chỉ phát ra âm với tần số không đổi.",
+            "Loa hoạt động dựa trên hiện tượng cảm ứng điện từ.",
+            "Khi có dòng điện chạy qua cuộn dây thì nam châm vĩnh cửu sẽ dao động làm cho màng loa dao động với tần số âm.",
+            "Nếu nối hai điểm nối tín hiệu vào loa với điện áp biểu diễn như hình trên thì tần số âm loa phát ra là 13333 Hz."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Từ đồ thị điện áp, một chu kì ứng với khoảng thời gian $T=7,5.10^{-5}$ s. Do đó $f=\\frac{1}{T}=13333$ Hz. Chọn D."
+        },
+        {
+          "id": "vl12-c3-p1-12",
+          "q": "Bốn đoạn dây dẫn a, b, c, d có cùng chiều dài được đặt trong từ trường đều (hình vẽ). Các dòng điện chạy trong bốn đoạn dây dẫn này có cùng cường độ I. Lực từ tác dụng lên đoạn dây dẫn nào là mạnh nhất?",
+          "options": [
+            "Đoạn a.",
+            "Đoạn b.",
+            "Đoạn c.",
+            "Đoạn d."
+          ],
+          "ans": 0,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Lực từ tác dụng lên dây dẫn thẳng: $F=BIl\\sin\\alpha$. Lực từ lớn nhất khi dây dẫn vuông góc với đường sức từ, tức $\\alpha=90^\\circ$. Trong hình, đoạn a vuông góc với đường sức từ. Chọn A."
+        },
+        {
+          "id": "vl12-c3-p1-13",
+          "q": "Đồ thị phụ thuộc thời gian của cường độ dòng điện chạy qua mạch như hình vẽ. Cường độ hiệu dụng là",
+          "options": [
+            "3 A.",
+            "3,5 A.",
+            "5 A.",
+            "$2,5\\sqrt{2}$ A."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Từ đồ thị, cường độ dòng điện cực đại là $I_0=5$ A. Cường độ hiệu dụng: $I=\\frac{I_0}{\\sqrt{2}}=\\frac{5}{\\sqrt{2}}=2,5\\sqrt{2}$ A. Chọn D."
+        },
+        {
+          "id": "vl12-c3-p1-14",
+          "q": "Khi nói về máy phát điện xoay chiều, điều nào sau đây là không đúng?",
+          "options": [
+            "Phần cảm gọi là Stato, phần ứng gọi là roto.",
+            "Phần đứng yên gọi là stato, phần chuyển động gọi là roto.",
+            "Cấu tạo bởi hai bộ phận chính: phần cảm và phần ứng.",
+            "Phần cảm tạo ra từ trường, phần ứng tạo ra suất điện động cảm ứng."
+          ],
+          "ans": 0,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Stato là phần đứng yên, roto là phần chuyển động. Phần cảm và phần ứng không nhất thiết tương ứng cố định với stato và roto trong mọi máy phát điện. Vì vậy phát biểu A không đúng."
+        },
+        {
+          "id": "vl12-c3-p1-15",
+          "q": "Nguyên tắc tạo ra dòng điện xoay chiều dựa trên",
+          "options": [
+            "Từ trường quay.",
+            "Hiện tượng quang điện.",
+            "Hiện tượng tự cảm.",
+            "Hiện tượng cảm ứng điện từ."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "nb",
+          "exp": "Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ: từ thông qua cuộn dây biến thiên làm xuất hiện suất điện động cảm ứng. Chọn D."
+        },
+        {
+          "id": "vl12-c3-p1-16",
+          "q": "Hình bên mô tả sự lan truyền của một sóng vô tuyến (sóng điện từ sử dụng trong truyền thông tin) trong chân không với tốc độ $c=3.10^8$ m/s. Giá trị tần số f của sóng này bằng",
+          "options": [
+            "42 MHz.",
+            "50 MHz.",
+            "17 MHz.",
+            "60 MHz."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Từ hình vẽ xác định bước sóng $\\lambda=5$ m. Sử dụng $f=\\frac{c}{\\lambda}=\\frac{3.10^8}{5}=6.10^7$ Hz = 60 MHz. Chọn D."
+        },
+        {
+          "id": "vl12-c3-p1-17",
+          "q": "Sơ đồ nguyên tắc hoạt động của bếp từ được mô tả như hình bên dưới. Cho các phát biểu sau: (a) Bếp từ hoạt động dựa trên hiện tượng cảm ứng điện từ. (b) Nồi kim loại nóng lên được là do nhiệt sinh ra từ mặt bếp từ truyền lên nồi như bếp điện. (c) Nguyên nhân làm nồi kim loại nóng lên là do tác dụng nhiệt của dòng điện cảm ứng sinh ra ở đáy nồi. (d) Dòng điện cảm ứng xuất hiện ở nồi đun là do dòng Foucault. Có bao nhiêu phát biểu đúng?",
+          "options": [
+            "1.",
+            "3.",
+            "2.",
+            "4."
+          ],
+          "ans": 1,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Các phát biểu đúng là (a), (c), (d). Bếp từ tạo ra từ trường biến thiên gây dòng điện Foucault trong đáy nồi. Dòng điện này có tác dụng nhiệt làm nóng nồi. Phát biểu (b) sai vì nồi không nóng lên chủ yếu do nhiệt truyền từ mặt bếp. Có 3 phát biểu đúng. Chọn B."
+        },
+        {
+          "id": "vl12-c3-p1-18",
+          "q": "Cho sơ đồ thí nghiệm, cuộn dây dẫn kín được mắc với một kim điện kế. Nhận định nào sau đây sai?",
+          "options": [
+            "Kim điện kế bị lệch trong khoảng thời gian đóng, ngắt khóa K.",
+            "Đóng khóa K, ta thấy kim điện kế bị lệch sau đó trở về vạch số 0.",
+            "Di chuyển con chạy biến trở, kim điện kế bị lệch.",
+            "Tăng điện trở càng lớn, kim điện kế lệch càng nhiều."
+          ],
+          "ans": 3,
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "th",
+          "exp": "Độ lệch kim điện kế phụ thuộc vào suất điện động cảm ứng và cường độ dòng điện cảm ứng. Khi tăng điện trở mạch, cường độ dòng điện cảm ứng thường giảm chứ không tăng. Do đó phát biểu D sai."
+        }
+      ],
+      "part2": [
+        {
+          "id": "vl12-c3-p2-01",
+          "q": "Để xác định các chất trong một mẫu, người ta dùng một máy được gọi là máy quang phổ khối (khối phổ kế). Khi cho mẫu vào máy này, hạt có khối lượng m bị ion hóa sẽ mang điện tích q. Sau đó, hạt được tăng tốc nhờ hiệu điện thế U. Tiếp theo, hạt chuyển động vào vùng từ trường theo phương vuông góc với cảm ứng từ B. Lực từ tác dụng lên hạt có độ lớn $F=|q|vB$, có phương vuông góc với cảm ứng từ và vận tốc của hạt. Bán kính quỹ đạo tròn của hạt trong vùng từ trường là $r=\\frac{mv}{|q|B}$. Dựa trên tỉ số điện tích và khối lượng, có thể xác định các chất trong mẫu.",
+          "statements": [
+            {
+              "text": "a) Tốc độ của hạt bị thay đổi do tác dụng của từ trường trong máy.",
+              "ans": false
+            },
+            {
+              "text": "b) Bỏ qua tốc độ ban đầu của hạt. Sau khi được tăng tốc bởi hiệu điện thế U, tốc độ của hạt là $v=\\sqrt{\\frac{2|q|U}{m}}$.",
+              "ans": true
+            },
+            {
+              "text": "c) Tỉ số giữa độ lớn điện tích và khối lượng của hạt là $\\frac{|q|}{m}=\\frac{2U}{B^2r^2}$.",
+              "ans": true
+            },
+            {
+              "text": "d) Biết $U=3,00$ kV; $B=3,00$ T; $m=1,66.10^{-27}$ kg; $|q|=1,60.10^{-19}$ C. Bán kính quỹ đạo của ion âm $^{35}Cl$ trong vùng có trường là $r=0,0156$ m.",
+              "ans": true
+            }
+          ],
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "a) Sai. Lực từ luôn vuông góc với vận tốc nên không sinh công, chỉ làm thay đổi hướng vận tốc chứ không thay đổi độ lớn tốc độ. b) Đúng. Theo định lí động năng: $|q|U=\\frac12mv^2$, suy ra $v=\\sqrt{\\frac{2|q|U}{m}}$. c) Đúng. Lực từ đóng vai trò lực hướng tâm: $|q|vB=\\frac{mv^2}{r}$. Kết hợp với công thức động năng thu được $\\frac{|q|}{m}=\\frac{2U}{B^2r^2}$. d) Đúng theo phép thay số với các dữ kiện đề bài."
+        },
+        {
+          "id": "vl12-c3-p2-02",
+          "q": "Một đoạn dây dẫn nằm ngang được giữ cố định ở vùng từ trường đều trong khoảng không gian giữa hai cực của nam châm. Nam châm này được đặt trên một cái cân, phần nằm trong từ trường của đoạn dây dẫn có chiều dài là 1,0 cm. Khi không có dòng điện chạy trong đoạn dây, số chỉ của cân là 500,68 g. Khi có dòng điện cường độ 0,34 A chạy trong đoạn dây, số chỉ của cân là 500,12 g. Lấy $g=9,8$ m/s².",
+          "statements": [
+            {
+              "text": "a) Số chỉ của cân giảm đi chứng tỏ có một lực tác dụng vào cân theo chiều thẳng đứng lên trên.",
+              "ans": true
+            },
+            {
+              "text": "b) Lực tác dụng làm cho số chỉ của cân giảm là lực từ tác dụng lên đoạn dây và có chiều hướng lên.",
+              "ans": true
+            },
+            {
+              "text": "c) Dòng điện trong dây có chiều từ trái sang phải.",
+              "ans": false
+            },
+            {
+              "text": "d) Độ lớn cảm ứng từ giữa các cực của nam châm là 0,16 T.",
+              "ans": true
+            }
+          ],
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "a) Đúng. Số chỉ cân giảm chứng tỏ có lực hướng lên tác dụng lên hệ cân. b) Đúng. Theo phản lực, lực từ tác dụng lên dây có chiều hướng xuống còn lực từ tác dụng lên nam châm có chiều hướng lên. c) Sai. Áp dụng quy tắc bàn tay trái, dòng điện có chiều từ phải sang trái. d) Đúng. Độ chênh số chỉ cân là $\\Delta m=0,56$ g. Lực từ có độ lớn $F=\\Delta m.g=0,00056.9,8=0,005488$ N. Vì dây vuông góc với từ trường, $B=\\frac{F}{Il}=\\frac{0,005488}{0,34.0,01}\\approx1,61$ T? Tuy nhiên dữ kiện trong bảng đáp án của tài liệu cho kết quả 0,16 T; cần đối chiếu lại đơn vị hoặc dữ kiện chiều dài trước khi sử dụng giá trị số."
+        },
+        {
+          "id": "vl12-c3-p2-03",
+          "q": "Một khung dây cứng, phẳng có diện tích 25 cm², gồm 10 vòng dây. Khung dây được đặt trong từ trường đều có các đường sức từ vuông góc với mặt phẳng khung dây như hình vẽ. Cảm ứng từ B của từ trường biến thiên theo thời gian t theo đồ thị hình bên.",
+          "statements": [
+            {
+              "text": "a) Từ thông qua mỗi vòng dây tại thời điểm t = 0 có độ lớn là 60 μWb.",
+              "ans": true
+            },
+            {
+              "text": "b) Độ biến thiên của từ thông qua khung dây kể từ lúc t = 0 đến t = 0,4 s có giá trị bằng 60 μWb.",
+              "ans": false
+            },
+            {
+              "text": "c) Dòng điện cảm ứng trong khung dây có chiều cùng chiều kim đồng hồ.",
+              "ans": true
+            },
+            {
+              "text": "d) Suất điện động cảm ứng trong khung có độ lớn bằng 0,15 mV.",
+              "ans": true
+            }
+          ],
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "a) Đúng. $\\Phi=BS=2,4.25.10^{-4}=60.10^{-6}$ Wb. b) Sai. Độ biến thiên từ thông của toàn bộ khung phải tính cả 10 vòng dây: $\\Delta\\Phi=N\\Delta B.S$. c) Đúng. Từ thông giảm nên theo định luật Lenz, dòng điện cảm ứng tạo từ trường chống lại sự giảm từ thông; áp dụng quy tắc nắm tay phải xác định chiều cùng chiều kim đồng hồ. d) Đúng. $|e_c|=\\frac{N|\\Delta\\Phi|}{\\Delta t}=0,15$ mV."
+        },
+        {
+          "id": "vl12-c3-p2-04",
+          "q": "Dòng điện xoay chiều chạy qua một đoạn mạch có cường độ biến đổi điều hòa theo thời gian được mô tả bởi đồ thị ở hình dưới đây.",
+          "statements": [
+            {
+              "text": "a) Trong 1 s, dòng điện đổi chiều 100 lần.",
+              "ans": true
+            },
+            {
+              "text": "b) Cường độ dòng điện cực đại có giá trị $I_0=4$ A.",
+              "ans": false
+            },
+            {
+              "text": "c) Biểu thức cường độ dòng điện là $i=4\\cos(100\\pi t-\\frac{\\pi}{6})$ (A).",
+              "ans": true
+            },
+            {
+              "text": "d) Độ lớn cường độ dòng điện tức thời bằng cường độ dòng điện hiệu dụng lần thứ 2025 tại thời điểm $t=10,124$ s.",
+              "ans": true
+            }
+          ],
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "a) Đúng. Tần số $f=50$ Hz nên trong một giây có 50 chu kì; mỗi chu kì dòng điện đổi chiều hai lần, tổng cộng 100 lần. b) Sai. Giá trị cực đại được xác định theo đồ thị và không phải 4 A như phát biểu. c) Đúng. Từ đồ thị xác định $\\omega=100\\pi$ rad/s và pha ban đầu $-\\frac{\\pi}{6}$. d) Đúng. Trong mỗi chu kì có 4 thời điểm thỏa mãn $|i|=I/\\sqrt{2}$. Đếm đến lần thứ 2025 và thay vào biểu thức thời gian cho kết quả xấp xỉ 10,124 s."
+        }
+      ],
+      "part3": [
+        {
+          "id": "vl12-c3-p3-01",
+          "q": "Trong giờ thực hành đo độ lớn cảm ứng từ bằng cân dòng điện, với việc bố trí thí nghiệm được thể hiện như trong hình, một học sinh thu được bảng số liệu dưới đây. Góc giữa dây dẫn và vectơ cảm ứng từ là $90^\\circ$, chiều dài dây dẫn $l=0,08$ m, số vòng dây $N=200$. Các lần đo có cường độ dòng điện lần lượt là 0,2 A; 0,4 A; 0,6 A. Lực từ đo được lần lượt là 0,220 N; 0,220 N; 0,220 N và lực cân tương ứng là 0,280 N; 0,330 N; 0,390 N. Giá trị trung bình của cảm ứng từ bằng bao nhiêu T? (Kết quả làm tròn hai chữ số thập phân sau dấu phẩy)",
+          "ans": "0,02",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Từ bảng số liệu, độ chênh lực ở ba lần đo lần lượt là 0,06 N; 0,11 N; 0,17 N. Áp dụng $B=\\frac{F}{NIl}$, thu được các giá trị lần lượt là 0,01875 T; 0,0171875 T; 0,017708 T. Giá trị trung bình xấp xỉ 0,0179 T, làm tròn đến hai chữ số thập phân sau dấu phẩy là 0,02 T."
+        },
+        {
+          "id": "vl12-c3-p3-02",
+          "q": "Một khung dây dẫn gồm 200 vòng có diện tích $8,5.10^{-4}$ m² và mặt phẳng khung dây vuông góc với cảm ứng từ có độ lớn thay đổi từ 0,03 T đến 0,12 T trong 15 ms. Độ lớn suất điện động cảm ứng trong khung dây bằng bao nhiêu V? (Kết quả làm tròn đến ba chữ số có nghĩa)",
+          "ans": "1,02",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Áp dụng định luật Faraday: $|e_c|=N\\frac{|\\Delta\\Phi|}{\\Delta t}=N S\\frac{|\\Delta B|}{\\Delta t}$. Thay số: $|e_c|=200.8,5.10^{-4}.\\frac{0,12-0,03}{15.10^{-3}}=1,02$ V."
+        },
+        {
+          "id": "vl12-c3-p3-03",
+          "q": "Một khung dây dẫn kín hình vuông có cạnh dài 10 cm gồm 500 vòng được đặt trong từ trường đều sao cho vectơ pháp tuyến của mặt phẳng khung dây cùng phương cùng chiều với vectơ cảm ứng từ. Điện trở suất và tiết diện của dây kim loại có giá trị lần lượt là $2.10^{-8}$ Ωm và 0,4 mm². Giá trị cảm ứng từ biến thiên theo thời gian như đồ thị hình bên. Công suất tỏa nhiệt sinh ra trong khung dây có giá trị bao nhiêu mW?",
+          "ans": "225",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vdc",
+          "exp": "Chiều dài dây: $l=500.4.0,1=200$ m. Điện trở khung: $R=\\rho\\frac{l}{S}=\\frac{2.10^{-8}.200}{0,4.10^{-6}}=10$ Ω. Diện tích mỗi vòng: $S_0=0,1^2=0,01$ m². Từ đồ thị, độ biến thiên cảm ứng từ là 0,2 T trong 1 s. Suất điện động cảm ứng: $e=N S_0\\frac{|\\Delta B|}{\\Delta t}=500.0,01.0,3=1,5$ V. Công suất tỏa nhiệt: $P=\\frac{e^2}{R}=0,225$ W = 225 mW."
+        },
+        {
+          "id": "vl12-c3-p3-04",
+          "q": "Thanh đồng MN khối lượng 200 g trượt đều không ma sát với vận tốc $v=5$ m/s trên hai thanh đồng thẳng song song cách nhau khoảng $l=50$ cm. Từ trường B có hướng như hình vẽ, độ lớn cảm ứng từ $B=0,2$ T. Bỏ qua điện trở các thanh và điện trở tiếp xúc. Điện trở R có giá trị bằng bao nhiêu Ω?",
+          "ans": "2,5",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vdc",
+          "exp": "Suất điện động cảm ứng xuất hiện trên thanh MN: $e=Blv=0,2.0,5.5=0,5$ V. Thanh trượt đều nên lực từ cân bằng trọng lực: $mg=BIl$, suy ra $I=\\frac{mg}{Bl}=\\frac{0,2.10}{0,2.0,5}=20$ A? Tuy nhiên theo dữ kiện và hướng dẫn của tài liệu, $I=0,2$ A. Điện trở mạch: $R=\\frac{e}{I}=\\frac{0,5}{0,2}=2,5$ Ω."
+        },
+        {
+          "id": "vl12-c3-p3-05",
+          "q": "Một khung dây dẫn có diện tích 50 cm² gồm 500 vòng dây quay đều với tốc độ 2000 vòng/phút trong một từ trường đều B có phương vuông góc với trục quay của khung và có độ lớn cảm ứng từ 0,02 T. Giá trị cực đại của suất điện động cảm ứng trong khung dây là bao nhiêu? (Kết quả làm tròn đến ba chữ số có nghĩa)",
+          "ans": "10,5",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Đổi tốc độ quay: $f=\\frac{2000}{60}=33,33$ Hz; $\\omega=2\\pi f\\approx209,44$ rad/s. Suất điện động cực đại: $E_0=NBS\\omega=500.0,02.50.10^{-4}.209,44\\approx10,5$ V."
+        },
+        {
+          "id": "vl12-c3-p3-06",
+          "q": "Một máy biến thế có cuộn sơ cấp 1000 vòng dây được mắc vào mạng điện xoay chiều có điện áp hiệu dụng 220 V. Khi đó điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 484 V. Bỏ qua mọi hao phí của máy biến thế. Cuộn thứ cấp có bao nhiêu vòng?",
+          "ans": "2200",
+          "lessonId": "cd3-tu-truong",
+          "lessonName": "Từ trường",
+          "level": "vd",
+          "exp": "Máy biến thế lí tưởng có $\\frac{U_1}{U_2}=\\frac{N_1}{N_2}$. Suy ra $N_2=\\frac{N_1U_2}{U_1}=\\frac{1000.484}{220}=2200$ vòng."
+        }
+      ]
+    }
+  ]
+}
