@@ -4,6 +4,8 @@
   "subject": "Vật lí 12 - Chương trình GDPT 2018",
   "groups": [
     {
+      "title": "Chương I: Vật lí nhiệt",
+      "name": "Chương I: Vật lí nhiệt",
       "chapter": "Chương I: Vật lí nhiệt",
       "items": [
         {
@@ -51,6 +53,8 @@
       ]
     },
     {
+      "title": "Chương II: Khí lí tưởng",
+      "name": "Chương II: Khí lí tưởng",
       "chapter": "Chương II: Khí lí tưởng",
       "items": [
         {
@@ -98,6 +102,8 @@
       ]
     },
     {
+      "title": "Chương III: Từ trường",
+      "name": "Chương III: Từ trường",
       "chapter": "Chương III: Từ trường",
       "items": [
         {
@@ -145,6 +151,8 @@
       ]
     },
     {
+      "title": "Chương IV: Vật lí hạt nhân",
+      "name": "Chương IV: Vật lí hạt nhân",
       "chapter": "Chương IV: Vật lí hạt nhân",
       "items": [
         {
