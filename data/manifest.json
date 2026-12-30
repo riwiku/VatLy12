@@ -1,0 +1,13 @@
+{
+  "theoryFiles": [
+    "theory/Hk2.json"
+  ],
+  "examFiles": [
+    "exams/vl12-chuong3-gk2-ngo-gia-tu.json",
+    "exams/vl12-chuong3-tu-truong-01.json"
+  ],
+  "bankFiles": [
+    "bank/vl12-chuong3-gk2-ngo-gia-tu.json",
+    "bank/vl12-chuong3-tu-truong-01.json"
+  ]
+}
