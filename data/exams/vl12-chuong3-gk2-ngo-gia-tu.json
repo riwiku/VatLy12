@@ -24,33 +24,33 @@
         },
         {
           "id": "vl12-ngt-p1-02",
-          "q": "Cường độ dòng điện xoay chiều i = 2√2cos(100πt) (A) có giá trị hiệu dụng là bao nhiêu?",
+          "q": "Cường độ dòng điện xoay chiều $i = 2\\sqrt{2}\\cos(100\\pi t)\\text{ (A)}$ có giá trị hiệu dụng là bao nhiêu?",
           "options": [
             "4 A.",
             "2 A.",
-            "√2 A.",
-            "2√2 A."
+            "$\\sqrt{2}\\text{ A}$.",
+            "$2\\sqrt{2}\\text{ A}$."
           ],
           "ans": 1,
           "lessonId": "dong-dien-xoay-chieu",
           "lessonName": "Dòng điện xoay chiều",
           "level": "nb",
-          "exp": "Đáp án B. Cường độ dòng điện hiệu dụng được tính bằng I = I₀/√2. Với I₀ = 2√2 A, ta có I = 2√2/√2 = 2 A."
+          "exp": "Đáp án B. Cường độ dòng điện hiệu dụng được tính bằng $I = \\dfrac{I_0}{\\sqrt{2}}$. Với $I_0 = 2\\sqrt{2}\\text{ A}$, ta có $I = \\dfrac{2\\sqrt{2}}{\\sqrt{2}} = 2\\text{ A}$."
         },
         {
           "id": "vl12-ngt-p1-03",
-          "q": "Một máy hạ áp có số vòng dây của cuộn sơ cấp và cuộn thứ cấp lần lượt là N₁ và N₂. Kết luận nào sau đây là đúng?",
+          "q": "Một máy hạ áp có số vòng dây của cuộn sơ cấp và cuộn thứ cấp lần lượt là $N_1$ và $N_2$. Kết luận nào sau đây là đúng?",
           "options": [
-            "N₂/N₁ = 1.",
-            "N₂ = 1/N₁.",
-            "N₂/N₁ < 1.",
-            "N₂/N₁ > 1."
+            "$\\dfrac{N_2}{N_1} = 1$.",
+            "$N_2 = \\dfrac{1}{N_1}$.",
+            "$\\dfrac{N_2}{N_1} < 1$.",
+            "$\\dfrac{N_2}{N_1} > 1$."
           ],
           "ans": 2,
           "lessonId": "may-bien-ap",
           "lessonName": "Máy biến áp",
           "level": "nb",
-          "exp": "Đáp án C. Máy hạ áp có điện áp thứ cấp nhỏ hơn điện áp sơ cấp. Theo công thức U₂/U₁ = N₂/N₁, suy ra N₂/N₁ < 1, hay N₂ < N₁."
+          "exp": "Đáp án C. Máy hạ áp có điện áp thứ cấp nhỏ hơn điện áp sơ cấp. Theo công thức $U_2$/$U_1$ = $N_2$/$N_1$, suy ra $\\dfrac{N_2}{N_1} < 1$, hay $N_2$ < $N_1$."
         },
         {
           "id": "vl12-ngt-p1-04",
@@ -110,7 +110,7 @@
           "lessonId": "luc-tu",
           "lessonName": "Lực từ",
           "level": "nb",
-          "exp": "Đáp án C. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện có biểu thức F = BIl sinα. Khi B, l và α không đổi, lực từ tỉ lệ thuận với cường độ dòng điện I."
+          "exp": "Đáp án C. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện có biểu thức $F = BIl\\sin\\alpha$. Khi B, l và α không đổi, lực từ tỉ lệ thuận với cường độ dòng điện I."
         },
         {
           "id": "vl12-ngt-p1-08",
@@ -177,7 +177,7 @@
           "q": "Một khung dây có diện tích S đặt trong từ trường đều, cảm ứng từ B hợp với pháp tuyến mặt phẳng khung dây một góc α. Từ thông qua khung dây là biểu thức nào?",
           "options": [
             "Φ = BS tanα.",
-            "Φ = BS cosα.",
+            "$\\Phi = BS\\cos\\alpha$.",
             "Φ = BS.",
             "Φ = BS sinα."
           ],
@@ -185,7 +185,7 @@
           "lessonId": "tu-thong",
           "lessonName": "Từ thông",
           "level": "nb",
-          "exp": "Đáp án B. Từ thông qua một diện tích phẳng trong từ trường đều được xác định bằng Φ = BS cosα, trong đó α là góc giữa vectơ cảm ứng từ và vectơ pháp tuyến của mặt phẳng khung dây."
+          "exp": "Đáp án B. Từ thông qua một diện tích phẳng trong từ trường đều được xác định bằng $\\Phi = BS\\cos\\alpha$, trong đó α là góc giữa vectơ cảm ứng từ và vectơ pháp tuyến của mặt phẳng khung dây."
         },
         {
           "id": "vl12-ngt-p1-13",
@@ -200,7 +200,7 @@
           "lessonId": "luc-tu",
           "lessonName": "Lực từ",
           "level": "vd",
-          "exp": "Đáp án D. Ta có F = BIl sinα. Khi chiều dài l và cường độ dòng điện I đều tăng 2 lần, lực từ mới F' = B × 2I × 2l × sinα = 4F. Do đó lực từ tăng 4 lần."
+          "exp": "Đáp án D. Ta có $F = BIl\\sin\\alpha$. Khi chiều dài l và cường độ dòng điện I đều tăng 2 lần, lực từ mới F' = B × 2I × 2l × sinα = 4F. Do đó lực từ tăng 4 lần."
         },
         {
           "id": "vl12-ngt-p1-14",
@@ -246,7 +246,7 @@
           "lessonId": "luc-tu",
           "lessonName": "Lực từ",
           "level": "th",
-          "exp": "Đáp án A. Lực từ được tính bằng F = BIl sinα. Khi phần tử dòng điện song song với đường sức từ thì α = 0°, suy ra sin0° = 0 và lực từ bằng 0, là giá trị nhỏ nhất."
+          "exp": "Đáp án A. Lực từ được tính bằng $F = BIl\\sin\\alpha$. Khi phần tử dòng điện song song với đường sức từ thì α = 0°, suy ra sin0° = 0 và lực từ bằng 0, là giá trị nhỏ nhất."
         },
         {
           "id": "vl12-ngt-p1-17",
@@ -304,18 +304,18 @@
           "lessonId": "tu-truong",
           "lessonName": "Từ trường",
           "level": "th",
-          "exp": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai. a) Hai dây dẫn có dòng điện ngược chiều thì đẩy nhau; cùng chiều mới hút nhau. b) Theo quy tắc xác định lực từ, lực từ vuông góc với cả chiều dòng điện và vectơ cảm ứng từ. c) Chiều của vectơ cảm ứng từ trùng với chiều từ cực Nam đến cực Bắc của kim nam châm thử khi nằm cân bằng. d) Lực từ có độ lớn F = BIl sinα, nên khi dây dẫn song song với đường sức từ thì lực từ bằng 0."
+          "exp": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai. a) Hai dây dẫn có dòng điện ngược chiều thì đẩy nhau; cùng chiều mới hút nhau. b) Theo quy tắc xác định lực từ, lực từ vuông góc với cả chiều dòng điện và vectơ cảm ứng từ. c) Chiều của vectơ cảm ứng từ trùng với chiều từ cực Nam đến cực Bắc của kim nam châm thử khi nằm cân bằng. d) Lực từ có độ lớn $F = BIl\\sin\\alpha$, nên khi dây dẫn song song với đường sức từ thì lực từ bằng 0."
         },
         {
           "id": "vl12-ngt-p2-02",
-          "q": "Suất điện động trong một vòng dây có biểu thức e = 4cos(100πt + π/4) (V). Xét các phát biểu sau:",
+          "q": "Suất điện động trong một vòng dây có biểu thức $e = 4\\cos\\!\\left(100\\pi t + \\dfrac{\\pi}{4}\\right)\\text{ (V)}$. Xét các phát biểu sau:",
           "statements": [
             {
               "text": "a) Tại thời điểm 0,25 giây suất điện động có giá trị là -2 V.",
               "ans": false
             },
             {
-              "text": "b) Từ thông cực đại xuyên qua vòng dây này có giá trị 1/(50π) Wb.",
+              "text": "b) Từ thông cực đại xuyên qua vòng dây này có giá trị $\\dfrac{1}{50\\pi}\\text{ Wb}$.",
               "ans": false
             },
             {
@@ -330,14 +330,14 @@
           "lessonId": "cam-ung-dien-tu",
           "lessonName": "Suất điện động cảm ứng",
           "level": "vd",
-          "exp": "Đáp án: a) Sai; b) Sai; c) Sai; d) Đúng. a) Thay t = 0,25 s: e = 4cos(25π + π/4) = -2√2 V, không phải -2 V. b) Theo e = -dΦ/dt, từ thông cực đại Φ₀ = E₀/ω = 4/(100π) = 1/(25π) Wb, không phải 1/(50π) Wb. c) Giá trị hiệu dụng E = E₀/√2 = 2√2 V, không phải 4 V. d) So sánh với biểu thức chuẩn e = E₀cos(ωt + φ), ta có ω = 100π rad/s."
+          "exp": "Đáp án: a) Sai; b) Sai; c) Sai; d) Đúng. a) Thay t = 0,25 s: $e = 4\\cos\\!\\left(25\\pi + \\dfrac{\\pi}{4}\\right) = -2\\sqrt{2}\\text{ V}$, không phải -2 V. b) Theo $e = -\\dfrac{d\\Phi}{dt}$, từ thông cực đại $\\Phi_0 = \\dfrac{E_0}{\\omega} = \\dfrac{4}{100\\pi} = \\dfrac{1}{25\\pi}\\text{ Wb}$, không phải $\\dfrac{1}{50\\pi}\\text{ Wb}$. c) Giá trị hiệu dụng $E = \\dfrac{E_0}{\\sqrt{2}} = 2\\sqrt{2}\\text{ V}$, không phải 4 V. d) So sánh với biểu thức chuẩn $e = E_0\\cos(\\omega t + \\varphi)$, ta có $\\omega = 100\\pi\\text{ rad/s}$."
         },
         {
           "id": "vl12-ngt-p2-03",
-          "q": "Một cuộn dây dẫn kín có tiết diện 2,5 × 10⁻⁴ m² được đặt trong từ trường đều có độ lớn cảm ứng từ là 0,028 T. Xét các phát biểu sau:",
+          "q": "Một cuộn dây dẫn kín có tiết diện $2{,}5 \\times 10^{-4}\\text{ m}^2$ được đặt trong từ trường đều có độ lớn cảm ứng từ là 0,028 T. Xét các phát biểu sau:",
           "statements": [
             {
-              "text": "a) Khi mặt phẳng của cuộn dây hợp với vectơ cảm ứng từ một góc 30°, từ thông qua cuộn dây có độ lớn là 3,5 × 10⁻⁶ Wb.",
+              "text": "a) Khi mặt phẳng của cuộn dây hợp với vectơ cảm ứng từ một góc 30°, từ thông qua cuộn dây có độ lớn là $3{,}5 \\times 10^{-6}\\text{ Wb}$.",
               "ans": true
             },
             {
@@ -356,7 +356,7 @@
           "lessonId": "tu-thong",
           "lessonName": "Từ thông",
           "level": "vd",
-          "exp": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) Góc giữa mặt phẳng và vectơ B là 30°, nên góc giữa pháp tuyến và B là 60°. Φ = BS cos60° = 0,028 × 2,5 × 10⁻⁴ × 0,5 = 3,5 × 10⁻⁶ Wb. b) Khi mặt phẳng song song với B, pháp tuyến vuông góc với B nên Φ = 0. c) Φ = BS cosα, vì B và α không đổi nên tăng S gấp đôi làm từ thông tăng gấp đôi. d) Khi mặt phẳng vuông góc với B, pháp tuyến song song với B nên từ thông đạt giá trị cực đại, không phải bằng 0."
+          "exp": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) Góc giữa mặt phẳng và vectơ B là 30°, nên góc giữa pháp tuyến và B là 60°. Φ = BS cos60° = 0,028 × 2,5 × 10⁻⁴ × 0,5 = $3{,}5 \\times 10^{-6}\\text{ Wb}$. b) Khi mặt phẳng song song với B, pháp tuyến vuông góc với B nên Φ = 0. c) $\\Phi = BS\\cos\\alpha$, vì B và α không đổi nên tăng S gấp đôi làm từ thông tăng gấp đôi. d) Khi mặt phẳng vuông góc với B, pháp tuyến song song với B nên từ thông đạt giá trị cực đại, không phải bằng 0."
         },
         {
           "id": "vl12-ngt-p2-04",
@@ -382,7 +382,7 @@
           "lessonId": "may-bien-ap",
           "lessonName": "Máy biến áp",
           "level": "vd",
-          "exp": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. Ta có N₁ = 2400 vòng, N₂ = 800 vòng, U₁ = 210 V. Theo công thức U₂/U₁ = N₂/N₁ = 800/2400 = 1/3. Suy ra U₂ = 210/3 = 70 V. Vì U₂ < U₁ và N₂ < N₁ nên đây là máy hạ áp. Do đó a), b) đúng; c), d) sai."
+          "exp": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. Ta có $N_1$ = 2400 vòng, $N_2$ = 800 vòng, $U_1$ = 210 V. Theo công thức $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1} = \\dfrac{800}{2400} = \\dfrac{1}{3}$. Suy ra $U_2 = \\dfrac{210}{3} = 70\\text{ V}$. Vì $U_2 < U_1$ và $N_2 < N_1$ nên đây là máy hạ áp. Do đó a), b) đúng; c), d) sai."
         }
       ],
       "part3": [
@@ -402,7 +402,7 @@
           "lessonId": "luc-tu",
           "lessonName": "Lực từ",
           "level": "vd",
-          "exp": "Áp dụng công thức lực từ F = BIl sinα. Suy ra B = F/(Il sinα). Thay số: B = 0,02/(20 × 0,8 × sin60°) ≈ 0,001443 T = 1,443 mT. Làm tròn đến hàng phần mười được 1,4 mT. (Đáp án do AI giải)"
+          "exp": "Áp dụng công thức lực từ $F = BIl\\sin\\alpha$. Suy ra B = F/(Il sinα). Thay số: B = 0,02/(20 × 0,8 × sin60°) ≈ 0,001443 T = 1,443 mT. Làm tròn đến hàng phần mười được 1,4 mT. (Đáp án do AI giải)"
         },
         {
           "id": "vl12-ngt-p3-03",
@@ -429,7 +429,7 @@
           "lessonId": "dong-dien-xoay-chieu",
           "lessonName": "Dòng điện xoay chiều",
           "level": "nb",
-          "exp": "Biểu thức dòng điện có dạng i = I₀cos(ωt + φ), trong đó cường độ cực đại I₀ = 10 A. Cường độ hiệu dụng I = I₀/√2 = 10/√2 ≈ 7,071 A. Làm tròn đến hàng phần mười được 7,1 A. (Đáp án do AI giải)"
+          "exp": "Biểu thức dòng điện có dạng i = I₀cos(ωt + φ), trong đó cường độ cực đại I₀ = 10 A. Cường độ hiệu dụng $I = \\dfrac{I_0}{\\sqrt{2}}$ = 10/√2 ≈ 7,071 A. Làm tròn đến hàng phần mười được 7,1 A. (Đáp án do AI giải)"
         },
         {
           "id": "vl12-ngt-p3-06",
@@ -438,7 +438,7 @@
           "lessonId": "may-bien-ap",
           "lessonName": "Máy biến áp",
           "level": "vd",
-          "exp": "Gọi số vòng dây cuộn sơ cấp và thứ cấp lần lượt là N₁ và N₂. Ta có N₁ - N₂ = 1200 và N₁ + N₂ = 3600. Cộng hai phương trình: 2N₁ = 4800, suy ra N₁ = 2400 vòng. Do đó N₂ = 1200 vòng. Áp dụng công thức máy biến áp lí tưởng: U₂/U₁ = N₂/N₁ = 1200/2400 = 1/2. Suy ra U₂ = 120 × 1/2 = 60 V. (Đáp án do AI giải)"
+          "exp": "Gọi số vòng dây cuộn sơ cấp và thứ cấp lần lượt là $N_1$ và $N_2$. Ta có $N_1$ - $N_2$ = 1200 và $N_1$ + $N_2$ = 3600. Cộng hai phương trình: 2$N_1$ = 4800, suy ra $N_1$ = 2400 vòng. Do đó $N_2$ = 1200 vòng. Áp dụng công thức máy biến áp lí tưởng: $U_2$/$U_1$ = $\\dfrac{N_2}{N_1} = 1$200/2400 = 1/2. Suy ra $U_2$ = 120 × 1/2 = 60 V. (Đáp án do AI giải)"
         }
       ]
     }
