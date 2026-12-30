@@ -1,0 +1,489 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "vl12-ngt-p1-01-nh",
+      "q": "Hành động nào sau đây không an toàn khi sử dụng điện?",
+      "options": [
+        "Nối đất cho các thiết bị điện.",
+        "Rửa sạch các thiết bị điện sau mỗi lần sử dụng bằng nước hoặc cồn y tế.",
+        "Lắp đặt CB (Aptomat) để bảo vệ mạch điện.",
+        "Không sử dụng điện thoại di động khi đang sạc pin."
+      ],
+      "ans": 1,
+      "lessonId": "an-toan-dien",
+      "lessonName": "An toàn điện",
+      "level": "nb",
+      "exp": "Đáp án B. Không được rửa thiết bị điện bằng nước hoặc cồn khi thiết bị chưa được ngắt điện và xử lý an toàn. Nước có thể dẫn điện, gây nguy hiểm cho người sử dụng. Nối đất và lắp CB là những biện pháp bảo vệ an toàn điện.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-02-nh",
+      "q": "Cường độ dòng điện xoay chiều i = 2√2cos(100πt) (A) có giá trị hiệu dụng là bao nhiêu?",
+      "options": [
+        "4 A.",
+        "2 A.",
+        "√2 A.",
+        "2√2 A."
+      ],
+      "ans": 1,
+      "lessonId": "dong-dien-xoay-chieu",
+      "lessonName": "Dòng điện xoay chiều",
+      "level": "nb",
+      "exp": "Đáp án B. Cường độ dòng điện hiệu dụng được tính bằng I = I₀/√2. Với I₀ = 2√2 A, ta có I = 2√2/√2 = 2 A.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-03-nh",
+      "q": "Một máy hạ áp có số vòng dây của cuộn sơ cấp và cuộn thứ cấp lần lượt là N₁ và N₂. Kết luận nào sau đây là đúng?",
+      "options": [
+        "N₂/N₁ = 1.",
+        "N₂ = 1/N₁.",
+        "N₂/N₁ < 1.",
+        "N₂/N₁ > 1."
+      ],
+      "ans": 2,
+      "lessonId": "may-bien-ap",
+      "lessonName": "Máy biến áp",
+      "level": "nb",
+      "exp": "Đáp án C. Máy hạ áp có điện áp thứ cấp nhỏ hơn điện áp sơ cấp. Theo công thức U₂/U₁ = N₂/N₁, suy ra N₂/N₁ < 1, hay N₂ < N₁.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-04-nh",
+      "q": "Trong sóng điện từ, cường độ điện trường E và cảm ứng từ B có quan hệ như thế nào?",
+      "options": [
+        "Cùng chiều nhau.",
+        "Tạo với nhau góc 45°.",
+        "Tạo với nhau góc 90°.",
+        "Ngược chiều nhau."
+      ],
+      "ans": 2,
+      "lessonId": "song-dien-tu",
+      "lessonName": "Sóng điện từ",
+      "level": "nb",
+      "exp": "Đáp án C. Trong sóng điện từ, vectơ cường độ điện trường E và vectơ cảm ứng từ B luôn vuông góc với nhau, đồng thời đều vuông góc với phương truyền sóng.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-05-nh",
+      "q": "Một khung dây hình vuông cạnh 20 cm nằm toàn bộ trong một từ trường đều và vuông góc với các đường cảm ứng từ. Trong thời gian 0,2 s, cảm ứng từ của từ trường giảm từ 1,2 T về 0. Suất điện động cảm ứng của khung dây trong thời gian đó có độ lớn là bao nhiêu?",
+      "options": [
+        "240 mV.",
+        "1,2 V.",
+        "240 V.",
+        "2,4 V."
+      ],
+      "ans": 0,
+      "lessonId": "cam-ung-dien-tu",
+      "lessonName": "Hiện tượng cảm ứng điện từ",
+      "level": "vd",
+      "exp": "Đáp án A. Diện tích khung dây S = 0,2² = 0,04 m². Vì mặt phẳng khung vuông góc với đường sức từ nên từ thông Φ = BS. Áp dụng định luật Faraday: |e| = S|ΔB|/Δt = 0,04 × 1,2/0,2 = 0,24 V = 240 mV.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-06-nh",
+      "q": "Cấu tạo của máy phát điện xoay chiều một pha gồm hai phần chính là gì?",
+      "options": [
+        "Phần cảm và phần ứng.",
+        "Phần cảm và stato.",
+        "Phần ứng và stato.",
+        "Phần ứng và roto."
+      ],
+      "ans": 0,
+      "lessonId": "may-phat-dien",
+      "lessonName": "Máy phát điện xoay chiều",
+      "level": "nb",
+      "exp": "Đáp án A. Máy phát điện xoay chiều một pha gồm hai bộ phận chính là phần cảm (tạo ra từ trường) và phần ứng (nơi xuất hiện suất điện động cảm ứng).",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-07-nh",
+      "q": "Lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện tỉ lệ thuận với đại lượng nào sau đây khi các yếu tố khác không đổi?",
+      "options": [
+        "Căn bậc hai của hiệu điện thế giữa hai đầu đoạn dây.",
+        "Điện trở của đoạn dây.",
+        "Cường độ dòng điện qua đoạn dây.",
+        "Bình phương hiệu điện thế giữa hai đầu đoạn dây."
+      ],
+      "ans": 2,
+      "lessonId": "luc-tu",
+      "lessonName": "Lực từ",
+      "level": "nb",
+      "exp": "Đáp án C. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện có biểu thức F = BIl sinα. Khi B, l và α không đổi, lực từ tỉ lệ thuận với cường độ dòng điện I.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-08-nh",
+      "q": "Suất điện động cảm ứng trong mạch kín tỉ lệ với đại lượng nào?",
+      "options": [
+        "Độ lớn của từ thông qua mạch.",
+        "Tốc độ biến thiên của từ thông qua mạch.",
+        "Độ lớn của cảm ứng từ.",
+        "Thời gian xảy ra sự biến thiên từ thông qua mạch."
+      ],
+      "ans": 1,
+      "lessonId": "cam-ung-dien-tu",
+      "lessonName": "Hiện tượng cảm ứng điện từ",
+      "level": "th",
+      "exp": "Đáp án B. Theo định luật Faraday, độ lớn suất điện động cảm ứng trong mạch kín tỉ lệ với tốc độ biến thiên của từ thông qua mạch: |e| = |ΔΦ/Δt|. Với cuộn dây N vòng: |e| = N|ΔΦ/Δt|.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-09-nh",
+      "q": "Tại thời điểm t = 5 s, cường độ dòng điện xoay chiều qua mạch bằng 3 A, đó là đại lượng nào?",
+      "options": [
+        "Cường độ cực đại.",
+        "Cường độ tức thời.",
+        "Cường độ hiệu dụng.",
+        "Cường độ trung bình."
+      ],
+      "ans": 1,
+      "lessonId": "dong-dien-xoay-chieu",
+      "lessonName": "Dòng điện xoay chiều",
+      "level": "nb",
+      "exp": "Đáp án B. Giá trị cường độ dòng điện được xác định tại một thời điểm cụ thể là cường độ tức thời. Nó có thể thay đổi theo thời gian và được biểu diễn bằng i = I₀cos(ωt + φ).",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-10-nh",
+      "q": "Điện trường xoáy là điện trường có đặc điểm nào sau đây?",
+      "options": [
+        "Không phụ thuộc thời gian.",
+        "Do điện tích đứng yên tạo ra.",
+        "Có các đường sức xuất phát từ điện tích dương.",
+        "Có các đường sức là những đường cong khép kín."
+      ],
+      "ans": 3,
+      "lessonId": "dien-tu-truong",
+      "lessonName": "Điện từ trường",
+      "level": "nb",
+      "exp": "Đáp án D. Điện trường xoáy là điện trường có các đường sức điện là những đường cong khép kín. Nó được sinh ra bởi từ trường biến thiên theo thời gian.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-11-nh",
+      "q": "Chiều dòng điện cảm ứng được xác định bằng định luật nào trong các định luật sau đây?",
+      "options": [
+        "Định luật Newton về chuyển động.",
+        "Định luật Ohm cho vật dẫn kim loại.",
+        "Định luật Lenz về cảm ứng điện từ.",
+        "Định luật Coulomb về tương tác điện."
+      ],
+      "ans": 2,
+      "lessonId": "dinh-luat-lenz",
+      "lessonName": "Định luật Lenz",
+      "level": "nb",
+      "exp": "Đáp án C. Định luật Lenz xác định chiều dòng điện cảm ứng: dòng điện cảm ứng có chiều sao cho từ trường do nó sinh ra chống lại sự biến thiên từ thông đã sinh ra nó.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-12-nh",
+      "q": "Một khung dây có diện tích S đặt trong từ trường đều, cảm ứng từ B hợp với pháp tuyến mặt phẳng khung dây một góc α. Từ thông qua khung dây là biểu thức nào?",
+      "options": [
+        "Φ = BS tanα.",
+        "Φ = BS cosα.",
+        "Φ = BS.",
+        "Φ = BS sinα."
+      ],
+      "ans": 1,
+      "lessonId": "tu-thong",
+      "lessonName": "Từ thông",
+      "level": "nb",
+      "exp": "Đáp án B. Từ thông qua một diện tích phẳng trong từ trường đều được xác định bằng Φ = BS cosα, trong đó α là góc giữa vectơ cảm ứng từ và vectơ pháp tuyến của mặt phẳng khung dây.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-13-nh",
+      "q": "Một đoạn dây dẫn đặt trong từ trường đều. Nếu chiều dài dây dẫn và cường độ dòng điện qua dây dẫn đều tăng 2 lần thì độ lớn lực từ tác dụng lên dây dẫn thay đổi như thế nào?",
+      "options": [
+        "Không đổi.",
+        "Giảm 2 lần.",
+        "Tăng 2 lần.",
+        "Tăng 4 lần."
+      ],
+      "ans": 3,
+      "lessonId": "luc-tu",
+      "lessonName": "Lực từ",
+      "level": "vd",
+      "exp": "Đáp án D. Ta có F = BIl sinα. Khi chiều dài l và cường độ dòng điện I đều tăng 2 lần, lực từ mới F' = B × 2I × 2l × sinα = 4F. Do đó lực từ tăng 4 lần.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-14-nh",
+      "q": "Trong các hình vẽ sau, hình vẽ nào biểu diễn đúng chiều của đường sức từ của dòng điện trong dây dẫn thẳng dài vô hạn vuông góc với mặt phẳng hình vẽ?",
+      "options": [
+        "Chỉ có hình 3.",
+        "Chỉ có hình 1.",
+        "Chỉ có hình 2.",
+        "Hình 1 và 3."
+      ],
+      "ans": 3,
+      "lessonId": "tu-truong-dong-dien-thang",
+      "lessonName": "Từ trường của dòng điện thẳng",
+      "level": "th",
+      "exp": "Đáp án D. Áp dụng quy tắc nắm tay phải: ngón cái chỉ chiều dòng điện, các ngón còn lại khum lại chỉ chiều đường sức từ. Hình 1 biểu diễn dòng điện đi ra khỏi mặt phẳng hình vẽ với đường sức từ ngược chiều kim đồng hồ. Hình 3 biểu diễn dòng điện đi vào mặt phẳng hình vẽ với đường sức từ cùng chiều kim đồng hồ. Cả hai hình đều đúng.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-15-nh",
+      "q": "Để xác định chiều các đường sức từ của từ trường gây bởi dòng điện thẳng dài vô hạn, có thể sử dụng quy tắc nào?",
+      "options": [
+        "Định luật Lenz.",
+        "Quy tắc nắm tay phải.",
+        "Định luật Faraday.",
+        "Quy tắc bàn tay trái."
+      ],
+      "ans": 1,
+      "lessonId": "tu-truong-dong-dien-thang",
+      "lessonName": "Từ trường của dòng điện thẳng",
+      "level": "nb",
+      "exp": "Đáp án B. Quy tắc nắm tay phải được sử dụng để xác định chiều đường sức từ do dòng điện chạy trong dây dẫn thẳng gây ra. Ngón cái chỉ chiều dòng điện, các ngón còn lại khum theo chiều đường sức từ.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-16-nh",
+      "q": "Một phần tử dòng điện đặt vào trong một từ trường đều, lực từ tác dụng lên phần tử dòng điện có độ lớn nhỏ nhất khi nào?",
+      "options": [
+        "Phần tử dòng điện nằm song song với các đường sức từ.",
+        "Phần tử dòng điện nằm vuông góc với các đường sức từ.",
+        "Phần tử dòng điện hợp với từ trường góc 60°.",
+        "Phần tử dòng điện hợp với từ trường góc 45°."
+      ],
+      "ans": 0,
+      "lessonId": "luc-tu",
+      "lessonName": "Lực từ",
+      "level": "th",
+      "exp": "Đáp án A. Lực từ được tính bằng F = BIl sinα. Khi phần tử dòng điện song song với đường sức từ thì α = 0°, suy ra sin0° = 0 và lực từ bằng 0, là giá trị nhỏ nhất.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-17-nh",
+      "q": "Trong hiện tượng cảm ứng điện từ, suất điện động cảm ứng sinh ra do sự biến thiên của từ thông theo thời gian được xác định bằng biểu thức nào?",
+      "options": [
+        "e_c = -NΔΦ/Δt.",
+        "e_c = NΔΦΔt.",
+        "e_c = -NΔΦΔt.",
+        "e_c = NΔt/ΔΦ."
+      ],
+      "ans": 0,
+      "lessonId": "dinh-luat-faraday",
+      "lessonName": "Định luật Faraday",
+      "level": "nb",
+      "exp": "Đáp án A. Theo định luật Faraday kết hợp với định luật Lenz, suất điện động cảm ứng trong cuộn dây N vòng được xác định bởi e_c = -NΔΦ/Δt. Dấu âm thể hiện chiều chống lại sự biến thiên từ thông.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p1-18-nh",
+      "q": "Tính chất cơ bản của từ trường là gì?",
+      "options": [
+        "Gây ra sự biến đổi về tính chất điện của môi trường xung quanh.",
+        "Gây ra lực hấp dẫn lên các vật đặt trong nó.",
+        "Gây ra lực đàn hồi tác dụng lên các dòng điện và nam châm đặt trong nó.",
+        "Gây ra lực từ tác dụng lên nam châm hoặc lên dòng điện đặt trong nó."
+      ],
+      "ans": 3,
+      "lessonId": "tu-truong",
+      "lessonName": "Từ trường",
+      "level": "nb",
+      "exp": "Đáp án D. Tính chất cơ bản của từ trường là gây ra lực từ tác dụng lên nam châm hoặc dòng điện đặt trong nó. Đây là dấu hiệu đặc trưng để nhận biết sự tồn tại của từ trường.",
+      "part": 1,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p2-01-nh",
+      "q": "Trong các phát biểu sau đây về từ trường và lực từ, phát biểu nào đúng, phát biểu nào sai?",
+      "statements": [
+        {
+          "text": "a) Hai dây dẫn thẳng dài sẽ hút nhau khi dòng điện chạy trong chúng ngược chiều nhau.",
+          "ans": false
+        },
+        {
+          "text": "b) Lực từ do từ trường đều tác dụng lên một dây dẫn thẳng dài mang dòng điện có hướng vuông góc với cả hướng của dòng điện và hướng của vectơ cảm ứng từ.",
+          "ans": true
+        },
+        {
+          "text": "c) Tại một điểm của từ trường, cảm ứng từ có phương trùng với phương của kim nam châm nằm cân bằng tại điểm đang xét, có chiều từ cực Nam sang cực Bắc của kim nam châm.",
+          "ans": true
+        },
+        {
+          "text": "d) Từ trường luôn tác dụng lực lên một dây dẫn thẳng dài mang dòng điện được đặt cố định trong từ trường.",
+          "ans": false
+        }
+      ],
+      "lessonId": "tu-truong",
+      "lessonName": "Từ trường",
+      "level": "th",
+      "exp": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai. a) Hai dây dẫn có dòng điện ngược chiều thì đẩy nhau; cùng chiều mới hút nhau. b) Theo quy tắc xác định lực từ, lực từ vuông góc với cả chiều dòng điện và vectơ cảm ứng từ. c) Chiều của vectơ cảm ứng từ trùng với chiều từ cực Nam đến cực Bắc của kim nam châm thử khi nằm cân bằng. d) Lực từ có độ lớn F = BIl sinα, nên khi dây dẫn song song với đường sức từ thì lực từ bằng 0.",
+      "part": 2,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p2-02-nh",
+      "q": "Suất điện động trong một vòng dây có biểu thức e = 4cos(100πt + π/4) (V). Xét các phát biểu sau:",
+      "statements": [
+        {
+          "text": "a) Tại thời điểm 0,25 giây suất điện động có giá trị là -2 V.",
+          "ans": false
+        },
+        {
+          "text": "b) Từ thông cực đại xuyên qua vòng dây này có giá trị 1/(50π) Wb.",
+          "ans": false
+        },
+        {
+          "text": "c) Suất điện động hiệu dụng bằng 4 V.",
+          "ans": false
+        },
+        {
+          "text": "d) Tần số góc của suất điện động này là 100π rad/s.",
+          "ans": true
+        }
+      ],
+      "lessonId": "cam-ung-dien-tu",
+      "lessonName": "Suất điện động cảm ứng",
+      "level": "vd",
+      "exp": "Đáp án: a) Sai; b) Sai; c) Sai; d) Đúng. a) Thay t = 0,25 s: e = 4cos(25π + π/4) = -2√2 V, không phải -2 V. b) Theo e = -dΦ/dt, từ thông cực đại Φ₀ = E₀/ω = 4/(100π) = 1/(25π) Wb, không phải 1/(50π) Wb. c) Giá trị hiệu dụng E = E₀/√2 = 2√2 V, không phải 4 V. d) So sánh với biểu thức chuẩn e = E₀cos(ωt + φ), ta có ω = 100π rad/s.",
+      "part": 2,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p2-03-nh",
+      "q": "Một cuộn dây dẫn kín có tiết diện 2,5 × 10⁻⁴ m² được đặt trong từ trường đều có độ lớn cảm ứng từ là 0,028 T. Xét các phát biểu sau:",
+      "statements": [
+        {
+          "text": "a) Khi mặt phẳng của cuộn dây hợp với vectơ cảm ứng từ một góc 30°, từ thông qua cuộn dây có độ lớn là 3,5 × 10⁻⁶ Wb.",
+          "ans": true
+        },
+        {
+          "text": "b) Khi mặt phẳng của cuộn dây song song với vectơ cảm ứng từ thì từ thông qua cuộn dây bằng không.",
+          "ans": true
+        },
+        {
+          "text": "c) Nếu tăng diện tích vòng dây lên gấp đôi thì từ thông gửi qua cuộn dây đó tăng gấp đôi.",
+          "ans": true
+        },
+        {
+          "text": "d) Khi mặt phẳng của cuộn dây vuông góc với vectơ cảm ứng từ thì từ thông qua cuộn dây bằng không.",
+          "ans": false
+        }
+      ],
+      "lessonId": "tu-thong",
+      "lessonName": "Từ thông",
+      "level": "vd",
+      "exp": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) Góc giữa mặt phẳng và vectơ B là 30°, nên góc giữa pháp tuyến và B là 60°. Φ = BS cos60° = 0,028 × 2,5 × 10⁻⁴ × 0,5 = 3,5 × 10⁻⁶ Wb. b) Khi mặt phẳng song song với B, pháp tuyến vuông góc với B nên Φ = 0. c) Φ = BS cosα, vì B và α không đổi nên tăng S gấp đôi làm từ thông tăng gấp đôi. d) Khi mặt phẳng vuông góc với B, pháp tuyến song song với B nên từ thông đạt giá trị cực đại, không phải bằng 0.",
+      "part": 2,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p2-04-nh",
+      "q": "Một máy biến áp lí tưởng gồm cuộn sơ cấp có 2400 vòng dây và cuộn thứ cấp có 800 vòng dây. Nối hai đầu cuộn sơ cấp với điện áp xoay chiều có giá trị hiệu dụng là 210 V. Xét các phát biểu sau:",
+      "statements": [
+        {
+          "text": "a) Điện áp hai đầu cuộn sơ cấp lớn hơn điện áp hai đầu cuộn thứ cấp.",
+          "ans": true
+        },
+        {
+          "text": "b) Điện áp hiệu dụng giữa hai đầu cuộn thứ cấp khi máy biến áp hoạt động không tải là 70 V.",
+          "ans": true
+        },
+        {
+          "text": "c) Tỉ số điện áp giữa hai đầu cuộn thứ cấp và hai đầu cuộn sơ cấp là 3.",
+          "ans": false
+        },
+        {
+          "text": "d) Máy biến áp này là máy tăng áp.",
+          "ans": false
+        }
+      ],
+      "lessonId": "may-bien-ap",
+      "lessonName": "Máy biến áp",
+      "level": "vd",
+      "exp": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. Ta có N₁ = 2400 vòng, N₂ = 800 vòng, U₁ = 210 V. Theo công thức U₂/U₁ = N₂/N₁ = 800/2400 = 1/3. Suy ra U₂ = 210/3 = 70 V. Vì U₂ < U₁ và N₂ < N₁ nên đây là máy hạ áp. Do đó a), b) đúng; c), d) sai.",
+      "part": 2,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-01-nh",
+      "q": "Khi chụp cộng hưởng từ, để máy ghi nhận thông tin chính xác và tránh nguy hiểm, phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử có một vòng kim loại nằm trong máy sao cho mặt phẳng của vòng vuông góc với cảm ứng từ của từ trường do máy tạo ra khi chụp. Biết bán kính và điện trở của vòng này lần lượt là 3,9 cm và 0,01 Ω. Trong 0,40 s, độ lớn của cảm ứng từ này giảm đều từ 1,80 T xuống 0,20 T. Cường độ dòng điện trong vòng kim loại này bằng bao nhiêu A (làm tròn kết quả đến chữ số hàng phần mười)?",
+      "ans": "1,9",
+      "lessonId": "cam-ung-dien-tu",
+      "lessonName": "Hiện tượng cảm ứng điện từ",
+      "level": "vdc",
+      "exp": "Tính diện tích vòng dây: S = πr² = π × 0,039² ≈ 0,004778 m². Độ biến thiên cảm ứng từ: |ΔB| = 1,80 - 0,20 = 1,60 T. Tốc độ biến thiên: |ΔB/Δt| = 1,60/0,40 = 4 T/s. Suất điện động cảm ứng: |e| = S|ΔB/Δt| = 0,004778 × 4 ≈ 0,01911 V. Theo định luật Ohm: I = |e|/R = 0,01911/0,01 ≈ 1,911 A. Làm tròn đến hàng phần mười được 1,9 A. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-02-nh",
+      "q": "Một đoạn dây dẫn dài 80 cm đặt trong từ trường đều sao cho dây dẫn hợp với vectơ cảm ứng từ B một góc 60°. Biết dòng điện chạy qua đoạn dây có cường độ I = 20 A và dây dẫn chịu một lực từ có độ lớn là F = 2 × 10⁻² N. Độ lớn của cảm ứng từ bằng bao nhiêu mT (làm tròn kết quả đến chữ số hàng phần mười)?",
+      "ans": "1,4",
+      "lessonId": "luc-tu",
+      "lessonName": "Lực từ",
+      "level": "vd",
+      "exp": "Áp dụng công thức lực từ F = BIl sinα. Suy ra B = F/(Il sinα). Thay số: B = 0,02/(20 × 0,8 × sin60°) ≈ 0,001443 T = 1,443 mT. Làm tròn đến hàng phần mười được 1,4 mT. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-03-nh",
+      "q": "Một khung dây có diện tích 5 cm² gồm 50 vòng dây. Đặt khung dây trong từ trường đều có cảm ứng từ B và quay khung dây theo mọi hướng. Từ thông qua khung dây có giá trị cực đại là 5 × 10⁻³ Wb. Cảm ứng từ B có độ lớn bằng bao nhiêu T?",
+      "ans": "0,2",
+      "lessonId": "tu-thong",
+      "lessonName": "Từ thông",
+      "level": "vd",
+      "exp": "Đổi diện tích: S = 5 cm² = 5 × 10⁻⁴ m². Từ thông cực đại qua cuộn dây N vòng là Φmax = NBS. Suy ra B = Φmax/(NS) = 5 × 10⁻³/(50 × 5 × 10⁻⁴) = 0,2 T. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-04-nh",
+      "q": "Một khung dây dẫn gồm 200 vòng, mỗi vòng có diện tích 8,5 × 10⁻⁴ m² và mặt phẳng khung dây vuông góc với vectơ cảm ứng từ. Biết cảm ứng từ có độ lớn thay đổi từ 0,03 T đến 0,12 T trong 15 ms. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây bằng bao nhiêu mV?",
+      "ans": "1020",
+      "lessonId": "cam-ung-dien-tu",
+      "lessonName": "Suất điện động cảm ứng",
+      "level": "vd",
+      "exp": "Ta có N = 200, S = 8,5 × 10⁻⁴ m², ΔB = 0,12 - 0,03 = 0,09 T và Δt = 15 ms = 0,015 s. Vì mặt phẳng khung vuông góc với B nên từ thông qua mỗi vòng là Φ = BS. Áp dụng định luật Faraday: |e| = NS|ΔB|/Δt = 200 × 8,5 × 10⁻⁴ × 0,09/0,015 = 1,02 V = 1020 mV. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-05-nh",
+      "q": "Một dòng điện chạy trong một đoạn mạch có cường độ i = 10cos(2πft + π/2) (A), với f > 0. Cường độ dòng điện hiệu dụng có giá trị bao nhiêu A (làm tròn kết quả đến chữ số hàng phần mười)?",
+      "ans": "7,1",
+      "lessonId": "dong-dien-xoay-chieu",
+      "lessonName": "Dòng điện xoay chiều",
+      "level": "nb",
+      "exp": "Biểu thức dòng điện có dạng i = I₀cos(ωt + φ), trong đó cường độ cực đại I₀ = 10 A. Cường độ hiệu dụng I = I₀/√2 = 10/√2 ≈ 7,071 A. Làm tròn đến hàng phần mười được 7,1 A. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    },
+    {
+      "id": "vl12-ngt-p3-06-nh",
+      "q": "Một máy biến áp lí tưởng có số vòng dây của cuộn sơ cấp nhiều hơn số vòng dây của cuộn thứ cấp là 1200 vòng, tổng số vòng dây của hai cuộn là 3600 vòng. Nếu đặt vào hai đầu cuộn sơ cấp một điện áp xoay chiều có giá trị hiệu dụng 120 V thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là bao nhiêu Vôn?",
+      "ans": "60",
+      "lessonId": "may-bien-ap",
+      "lessonName": "Máy biến áp",
+      "level": "vd",
+      "exp": "Gọi số vòng dây cuộn sơ cấp và thứ cấp lần lượt là N₁ và N₂. Ta có N₁ - N₂ = 1200 và N₁ + N₂ = 3600. Cộng hai phương trình: 2N₁ = 4800, suy ra N₁ = 2400 vòng. Do đó N₂ = 1200 vòng. Áp dụng công thức máy biến áp lí tưởng: U₂/U₁ = N₂/N₁ = 1200/2400 = 1/2. Suy ra U₂ = 120 × 1/2 = 60 V. (Đáp án do AI giải)",
+      "part": 3,
+      "source": "Đề Giữa Kì 2 Vật Lí 12 (Chương 3: Từ Trường) - THPT Số 1 Ngô Gia Tự"
+    }
+  ]
+}
